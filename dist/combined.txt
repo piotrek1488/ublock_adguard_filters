@@ -981,7 +981,7 @@ ceneo.pl##[class*="zone-skyscrapers"]
 !   GitHub => https://github.com/FiltersHeroes/PolishAnnoyanceFilters/issues
 ! Creator: blocker999
 ! Maintainer: Filters Heroes
-! Aktualizacja: sob, 26 gru 2026, 03:32 UTC+01:00
+! Aktualizacja: sob, 26 gru 2026, 22:56 UTC+00:00
 !
 !
 ! Newslettery (nie popupy)
@@ -1436,6 +1436,7 @@ dobredomy.pl###footerForm
 dobremiejsce.org##.popupaoc-button
 dobreprogramy.pl###phContent_SubscriptionsControl_lnkNewsletter
 dobrezabawki.com##.newsletter-control
+dobro-stany.pl##footer div.box:nth-of-type(5)
 dobry-kon.pl##.col-sm-3:nth-of-type(4)
 dobrzemieszkaj.pl##.box-22
 dojczland.info##.dahlia-form-row
@@ -1817,6 +1818,7 @@ kidsb2b.pl##div.footer-box:nth-of-type(3)
 kierunekspozywczy.pl###sb-newsletter
 kim24.pl###fboxNewsletter
 kim.elblag.pl##p > table > tbody > tr > td:nth-of-type(2)
+kingspaninsulation.pl##aside#navleft > a[href*="/Newsletter"]
 kingston.com##.s-footer__list--email
 kinguin.net###signup_kinguin_newsletter
 kiosk.ruch.com.pl##.footer-section--newsletter
@@ -2003,6 +2005,7 @@ mediaexpert.pl###section-newsletter, .m-newsletterBox
 medianarodowe.com##.widget_radium_newsletter
 mediarun.com,siecprzedsiebiorczychkobiet.pl##.vc_row-has-fill
 medicover.pl##.block-footer-menu-1 > .unbulleted.poziom1 > li:nth-of-type(4), .reg15
+medimask.pl##.shopify-section-group-footer-group .group-block:has(.email-signup-block)
 meditrendy.pl##div.wpb_row.row:nth-of-type(4) > .col-sm-12.wpb_column, .easymail_form_widget
 medme.pl##.newsletter-redesign
 melagu.pl##.ty-footer-form-block > .cm-processed-form
@@ -2189,6 +2192,7 @@ orlenoil.pl###WebPartWPQ3
 orsay.pl##.md\:min-w-\[500px\].md\:w-\[616px\].md\:px-16.md\:py-12.px-6.py-8
 osheeshop.eu##.footer-newsletter__box
 osheeshop.eu,zlotarybka24.com###subReqForm
+osprey-sklep.pl###newsletter-validate-detail.subscribe.form
 ostatniatawerna.pl###footer-section-bottom > .row > div[class]:first-of-type
 ostrowiecnr1.pl###formMailingDalej
 otop.org.pl##div.mcb-section.section:nth-of-type(9)
@@ -2833,6 +2837,7 @@ wydarzysie.pl###footer > .container > .tparent > div.tcell:nth-of-type(3)
 wydawnictwokobiece.pl##.panel-widget-style-for-13856-2-2-1.panel-widget-style > .textwidget > h3:nth-of-type(2) > strong, #text-6 > .textwidget > h4:nth-of-type(2), #text-6 > .textwidget > p:nth-of-type(5)
 wydawnictwoliterackie.pl##.newsletter_bcg
 wyklikane.pl##.post .mc4wp-form
+wykop.pl##.sidebar > article:has(#switch-newsletter-cta, [for="switch-newsletter-cta"])
 wymarzonyogrod.pl###contactable, #newsletter_ajax
 wynajmijhakera.pl##article + style + section > div:has(form [type="email"])
 wysokienapiecie.pl##.topbar__item.e-open-newsletter-box
@@ -2891,6 +2896,7 @@ quiosque.pl##div#footer-before-right div:has(> form[id*="newsletter"].subscribe)
 /btn-newsletter
 /button/newsletter.jpg
 /wp-content/plugins/wysija-newsletters
+||forms.freshmail.*/f/$subdocument,third-party
 ###bloc-newsletter:lang(pl)
 ###box-newsletter:lang(pl)
 ###box_newsletter:lang(pl)
@@ -4594,14 +4600,15 @@ avast.com###slide-top
 axtechnology.pl##.show_scroll
 b2b.fen.pl,hurt.techrol.com##.rollup
 b2btrade.eu##.back-to-top-arrow
+babaco.store###t4s-backToTop, .t4s-back-to-top
 baborow.pl###btn-totop
 badamydzieci.pl,bor-met.eu,imagene.me,polcovid.pl,zakpol.eu###smoothup
 balterio.com,pergo.pl##.c-top
 barbrafeszyn.pl##.tn-back-top
 batyra.pl,krasnystaw.eu,rolnex.pl##.js-up
+baumit.pl,beardrust.pl,e-katalog.pl,gazetasenior.pl,gezeta.pl,infowielkopolska.pl,mamygadzety.pl,pitbull.pl,skleprolniczy.com,socho.info.pl,targowek.gcity.pl##.scroll-up
 baza-firm.com.pl###goTopArrow
 bdb.com.pl###powrotBT
-beardrust.pl,e-katalog.pl,gazetasenior.pl,gezeta.pl,infowielkopolska.pl,mamygadzety.pl,pitbull.pl,skleprolniczy.com,socho.info.pl,targowek.gcity.pl##.scroll-up
 beaton.pl###btn-to-top
 begryf.pl##.base-scroll-to-top
 bekoczesci.pl###tbScrollToTop
@@ -4965,7 +4972,7 @@ km.auto.pl,nuty.eu###back-to-top-button
 kmdelikatesy.pl###scrollTopPage
 knorr.pl,lipton.com##.back-to-top-cta
 kod-rabatowy.pl,venezia.pl##.go_to_top
-kolibra.pl,meble-kass.pl,przelewy24.pl,wzso.pl##.progress-wrap
+kolibra.pl,meble-kass.pl,przelewy24.pl,wkato.app,wzso.pl##.progress-wrap
 komed.pl###el-top
 komornik-marchaj.pl##.rstpl-go-top
 komputronik.pl##aside button:has(.i-arrow-circle-up)
@@ -7022,6 +7029,8 @@ e-medest.pl,hiperpharm.pl##.banner-underpage
 e-stargard.pl##.hot-info-slider
 e-zikoapteka.pl##.banner-link, .background_banner
 ebok.vectra.pl###main-container > a[href="https://bm.pl/promocja-vectra-i-mastercard"]
+ebooki.nowaera.pl##html:has(> body + div) { will-change: unset !important; transform: none !important }
+ebooki.nowaera.pl##html:has(> body + iframe:not([src])) { will-change: unset !important; transform: none !important }
 eccoholiday.com###schowek
 echodnia.eu###toolbar
 edaxo.pl,wenko-sklep.pl###ecdp_popup
@@ -7893,6 +7902,8 @@ zyciepabianic.pl##.paper
 !#if ext_abp
 ##.buttonHomepage { remove: true }
 ##.containerHomepage { remove: true }
+eu,pl##.buttonHomepage { remove: true }
+eu,pl##.containerHomepage { remove: true }
 medonet.pl##footer + div:not([class], [id], [style]) { remove: true }
 polsatnews.pl##.series__item { remove: true }
 !#endif
@@ -8282,8 +8293,7 @@ zycie.pl##.right #multiple-versions, #premium-slide
 !
 !
 ! Filtry tymczasowe przed RTM
-login.ingbank.pl###cookie-banner-region { remove: true }
-login.ingbank.pl#@##cookie-banner-region
+!
 !
 !
 ! Filtry specjalne
@@ -8298,8 +8308,8 @@ polishannoyancefilters.netlify.app###pafdetect
 !@ Required: Do poprawnego działania wymagana jest lista EasyList Cookie List (EasyList - Cookie Notices) wraz z EasyList (Ads) lub AdGuard Base (w produktach AdGuard)!
 !@ Collaborators: MajkiIT, F4z, xxcriticxx, blocker999, hawkeye116477, krystian3w
 !@ Homepage: https://www.certyficate.it/
-!@ Version: 2026.11.15.0
-!@ Last modified: Sun, 15 Nov 2026, 18:53 UTC+00:00
+!@ Version: 2026.12.26.0
+!@ Last modified: Sat, 26 Dec 2026, 14:27 UTC+00:00
 !@ Expires: 2 days
 !@ Support:
 !@   Email => errorsfilters@certyficate.it
@@ -8311,11 +8321,10 @@ polishannoyancefilters.netlify.app###pafdetect
 !@ Copyright © 2026 Certyficate IT
 !@ Copyright © 2026 Filters Heroes
 !@ Najnowsza wersja zawsze na: https://www.certyficate.it/adblock/
-!@ v.2026.11.15.0 aktualizacja: nie, 15 lis 2026, 18:53 UTC+00:00
+!@ v.2026.12.26.0 aktualizacja: sob, 26 gru 2026, 14:27 UTC+00:00
 !@
 !@
 !@ Specyficzne filtry ukrywające
-!bezglutenowamama.pl###cookieSettingsOpenBtn
 1-st.com.pl,agrojd.com,agrospec.pl,arx.pl,aspel.com.pl,babysensepolska.pl,barline.eu,bikeman.pl,bosch.com.pl,browamator.pl,comarch-esklep.pl,cudnydom.pl,e-oazakrakow.pl,elabrick24.pl,esklep.bi1.pl,esklep.brandvital.eu,estetiq.pl,galerialazienek.pl,haczykowo.pl,kolorowymotylek.pl,kopalniasrebra.com,kran.tychy.pl,ksiegarniarubikon.pl,med4me.pl,nails.pl,nygus.pl,oftadirect.pl,ogrodekdziadunia.pl,papier24h.pl,papieryczerpane.pl,profesjonalne-nawadnianie.pl,selene.pl,sklep-agro-sklep.pl,sklep-narzedzia.pl,sklep.abydos.pl,sklep.agh.edu.pl,sklep.agro-eko.com.pl,sklep.agromasz.pl,sklep.balcamp.pl,sklep.benedetto.com.pl,sklep.budowniczy.com.pl,sklep.centrumbhpwpp.eu,sklep.dalimex.pl,sklep.kotrak.com,sklep.kskd.pl,sklep.mebloart.eu,sklep.miodyapis.pl,sklep.phalanxgames.pl,sklep.posto.pl,sklep.rol-mech.pl,sklep.salvatti.pl,sklep.sigma-max.pl,sklep.stalco.pl,sklepoptima.pl,spawalniczy-sklep.pl,swiatkoralikow.pl,swiatkoralikow2.pl,texasclub.pl,tvprodukt.pl,wierzynek.pl,workstyle.pl,wphmilitaria.pl##div[class*="config"][class*="messages" i]
 3dom.pro,alipaczka.pl,anmur.eu,aoc.com,avenidapoznan.com,bc.wbp.lodz.pl,bcpw.bg.pw.edu.pl,bibliotekacyfrowa.eu,biketeam.pl,bimobject.com,bip.gliwice.eu,bossa.pl,bossafund.pl,bossafx.pl,budmat.com,canalplus.com,chorzow.eu,corab.eu,czasopisma.fbc.net.pl,damy-rade.info,dbc.wroc.pl,diamante-wear.com,dpm.eu,druknij.to,eastbook.eu,f1experiences.com,gamet.eu,geo-polska.pl,ims.fm,inkubatorkultury.eu,jbc.jelenia-gora.pl,katowice-airport.com,kler.eu,koszulkomat.eu,kpbc.umk.pl,ksiaznicapodlaska.pl,kukbuk.pl,lefrosch.com,localmarket.no,maamstyle.com,marketbhp.pl,mateuszgrzesiak.com,media-tech.eu,metal-bud.eu,mg-pmm.com,motogron.com,naszefutrzaki.eu,pkpcargo.com,prochnik.com,prosave.pl,radiopark.fm,rocks-jeans.com,sapphiretech.com,sbc.wbp.kielce.pl,secretdelivery.pl,sso.comarch.com,stolmot.com,stomilagro.pl,swiatleku.pl,telko.in,trans.eu,trecnutrition.com,warszawa.promenada.com,wbc.poznan.pl,wearmedicine.com,wimbp.gorzow.pl,wmbc.olsztyn.pl,woopauto.com,yes2move.com,zak.edu.pl,zbc.ksiaznica.szczecin.pl,zbc.uz.zgora.pl,zwjr.pl##.cookies
 3kropki.pl###cklayGCM_pre, .modal-backdrop
@@ -8363,7 +8372,7 @@ a2lux.pl,autokomisosowa.pl##section[id*="_cookies_"][class*="_cookies_"]
 a2mobile.pl###oreos-popup
 a4-klub.pl,forum.benchmark.pl,pfmrc.eu###document_modal
 aa.org.pl##.ramka_box > p:has(> font > a[href*="/HTTP_cookie"])
-ab-partners.pl,al-lago.pl,aleje-smaku-katowice.skubacz.pl,apteka-amica.pl,ballettopizza.pl,barfoodporn.pl,barmlecznykukuryku.pl,bezglutenowyhert.pl,biblioteka.bydgoszcz.pl,bispol.pl,bmi-online.pl,choiceqr.com,cmp.med.pl,czystepowietrze.gov.pl,dlaroslin.pl,dobrekupony.pl,domzdrowia.pl,ekoahimsa.pl,finishparkiet.pl,fon-pizza.skubacz.pl,framire.pl,fresh-market.pl,gls-group.com,grappalodz.pl,grubybenek.pl,ichgcp.net,kmag.pl,kolobrzeg.info.pl,kontomaniak.pl,lagondola.pl,lavineria.pl,meblearkadius.pl,medexpress.pl,mobene.pl,montersi.pl,nbp.pl,nutrend.pl,omnires.com,piekielkopuchaczow.pl,pitstoppizza.pl,pizza-caffe.pl,pizzanawypasie.pl,pizzapaolo.pl,pizzasky.pl,pizzaujana.pl,pizzawinchester.pl,pizzazradosci.pl,pizzeria-mammamia.pl,pizzeria-simon.pl,pizzeriajedynka.pl,pizzeriajerry.pl,pizzeriakamera.pl,pizzeriaraptorius.pl,pizzeriastettin.pl,pizzeriaudziewczyn.pl,pomocdrogowa.info,rekinysukcesu.pl,rolmar.pl,shaushka.pl,sklep.incola.com.pl,snowboard-online.pl,swis-shop.pl,totaldeco.pl,tricolorepizza.pl,twisto.pl,ukucharek.com.pl,upajdydabrowka.pl,winogratka.pl,wodzilla.pl,wokandroll.pl,xlap24.pl###cc-main, #cc--main, .cookie-settings, button[data-cc="show-preferencesModal"], #cookie-button
+ab-partners.pl,al-lago.pl,aleje-smaku-katowice.skubacz.pl,apteka-amica.pl,ballettopizza.pl,barfoodporn.pl,barmlecznykukuryku.pl,bezglutenowyhert.pl,biblioteka.bydgoszcz.pl,bispol.pl,bmi-online.pl,choiceqr.com,cmp.med.pl,czystepowietrze.gov.pl,dlaroslin.pl,dobrekupony.pl,domzdrowia.pl,ekoahimsa.pl,finishparkiet.pl,fon-pizza.skubacz.pl,framire.pl,fresh-market.pl,gls-group.com,grappalodz.pl,grubybenek.pl,ichgcp.net,kmag.pl,kolobrzeg.info.pl,kontomaniak.pl,lagondola.pl,lavineria.pl,meblearkadius.pl,medexpress.pl,mobene.pl,montersi.pl,nbp.pl,nutrend.pl,omnires.com,piekielkopuchaczow.pl,pitstoppizza.pl,pizza-caffe.pl,pizzanawypasie.pl,pizzapaolo.pl,pizzasky.pl,pizzaujana.pl,pizzawinchester.pl,pizzazradosci.pl,pizzeria-mammamia.pl,pizzeria-simon.pl,pizzeriajedynka.pl,pizzeriajerry.pl,pizzeriakamera.pl,pizzeriaraptorius.pl,pizzeriastettin.pl,pizzeriaudziewczyn.pl,pomocdrogowa.info,pysznekarmy.pl,rekinysukcesu.pl,rolmar.pl,shaushka.pl,sklep.incola.com.pl,snowboard-online.pl,swis-shop.pl,totaldeco.pl,tricolorepizza.pl,twisto.pl,ukucharek.com.pl,upajdydabrowka.pl,winogratka.pl,wodzilla.pl,wokandroll.pl,xlap24.pl###cc-main, #cc--main, .cookie-settings, button[data-cc="show-preferencesModal"], #cookie-button
 abbvie.pl###omniTrackDiv
 abcalkoholu.pl,lech.pl,olewnik.com.pl,tyskie.pl,zubr.pl##.privacyModal
 abcjanikowo24.pl,bialobrzegi24.net,bielskirynek.pl,bilgoraj.com.pl,brodnica365.pl,chelmza365.pl,chocianow.com.pl,ciechocinek.biz,czasbrodnicy.pl,ddtorun.pl,ddwloclawek.pl,dziendobrypomorze.pl,dziennikhistoryczny.pl,e-chelmno.pl,e-golub.info.pl,e-krajna.pl,e-lubon.pl,e-wabrzezno.info.pl,ejarocin.pl,ekstrasierpc.pl,ekutno.pl,esopot.pl,expresskaszubski.pl,extrawalcz.pl,fakty.nl,faktyct.pl,faktypilskie.pl,gle24.pl,glospowiatusredzkiego.pl,glossokolowa.pl,gniewkowo.eu,gorlice24.pl,gostyn24.pl,grudziadz365.pl,gst24.pl,gwarek.com.pl,gwe24.pl,gwio.pl,haloursynow.pl,hej.mielec.pl,hej.rzeszow.pl,hej.slupsk.pl,ibytow.pl,infomogilno24.pl,infoskierniewice.pl,ipoddebice.pl,isanok.pl,iszczecinek.pl,itvszubin.pl,jastrowie24.pl,jura365.pl,ki24.info,kolniak24.eu,koronowo.net.pl,koscianiak.pl,legio24.pl,leszno24.pl,lowiczanin.info,magazynregionalny.pl,magazynzuzel.pl,miastko24.pl,modnymagazyn.pl,mojakruszwica.pl,motomagazyn.com,myglogow.pl,mypolkowice.pl,myszkow365.pl,naszpruszcz.pl,naszradziejow.pl,nizanskie.info,nowysztum.pl,nrypin.pl,pakosc24.pl,pleszew24.info,plonskwsieci.pl,police24.pl,portalsremski.pl,prawobrzeze24.pl,pulsciechanowa.pl,pulsgminy.pl,pulstygodnia.pl,radzyninfo.pl,roztocze.net,rydzyna24.pl,rzeczkrotoszynska.pl,siecportali.pl,slu24.pl,spotradomsko.pl,superchodziez.pl,swiecie24.pl,szemud24.pl,terazgabin.pl,terazlipno.pl,terazstrzelno.pl,tukutno.pl,tusochaczew.pl,tygodnik.pl,tygodnikketrzynski.pl,tyna.info.pl,uniejow.net.pl,wdrawskupomorskim.pl,wiescimiedzychodzkie.pl,wpu24.pl,wrzesnia.info.pl,wybudujemy.com.pl,zawiercie365.pl,ziemiagorowska.pl,zlomzy.pl,zyciesiedleckie.pl##.cmp-button
@@ -8516,7 +8525,7 @@ amundi.pl,chojnice24.pl###disclaimer
 andrychow.eu,gazetkipromocyjne.net,kamienieczabkowicki.eu,kreatywna-europa.eu,kujawy.info,planetamarvel.net,wielkopolska.travel##.pea_cook_wrapper
 andrzejzawada.pl,megataxi.pl,ptfm-slask.pl##body > div > div[style*="position"][style*="fixed"]:not([id], [class])
 angelos.pl,najlepszyrower.pl##.ccc
-aniagemma.com,bboptic.com,davezameryki.pl##.consent-banner-root
+aniagemma.com,bboptic.com,davezameryki.pl,kregliccy.pl##.consent-banner-root
 anime-odcinki.pl,beditom.pl###moove_gdpr_save_popup_settings_button
 anker.com##button:is([data-cc="show-preferencesModal"], [aria-label="Cookie preferences: Preferencje dotyczące plików cookie"])
 anmar-pl.com##.reveal-modal[data-cookie]
@@ -8643,6 +8652,7 @@ b2b.gerda.pl,fabrykazegarkow.pl,n69.pl,neuca.pl,zegarownia.pl##.cookies-consent
 b2b.grodno.pl##.cs-cookies-consents
 b2b.grodno.pl##.cs-cookies-consents-open
 b2c.vds.pl##.b2cCss-cookie-banner
+babaco.store##.csm-cmp-root
 babytvchannel.info###cookieStandart
 bacca.pl###CookieLawInfoPlugin
 badaniaprenatalne.pl###stb-14718
@@ -8707,6 +8717,7 @@ bethesda.net##visor-alert[name="visor-alert"] > div[class=""] > div > div:last-c
 betsson22.com##.bottom-snackbar.cookie-consent
 betsson22.com##.mat-snack-bar-container
 betsson.com###MsgAreaBottom
+bez-kabli.pl###ts2-consent:not(:has(> :is([hidden], [open])))
 bezglutenowamama.pl###bmCookieBanner.bm_cookie_banner:has(.bm_cookie_settings.bm_cookie_hidden)
 bezokularow.pl###cookieModalBottom.bottom-cookie
 bezowsikow.pl,fonix.pl,lactosan.pl,pirolam.pl,polopiryna.pl,polpharma.pl##.monit
@@ -8814,7 +8825,8 @@ blogger.com#?#[aria-label="Powiadomienia z Bloggera"]:has-text(cookie)
 bluecity.pl##.gp-gdpr__belt
 bluegames.pl,sklepslodkapasja.pl##.notification-wrapper-bottom.notification-wrapper
 blulink.pl##.privatepolicy
-bnpparibas.pl###kg-cookie-content.kg-cookie-content
+bnpparibas.pl###kg-cookie-content, .kg-cookie-content
+bnpparibas.pl###kg_cookie_content, .kg-cookie-content
 bnpparibas.pl##div[class^="CookiesPopUp_popup-container"]
 bnx.pl###mySitePopupLayer_xas123
 boards.net,freeforums.net,proboards.com##.qc-ccpa-persistent-link
@@ -9022,6 +9034,7 @@ comarch.pl##html:not([class*="consent-modal_"]) body:not(.consent-modal__body) .
 comarch.pl#?#html:not([class*="consent-modal"]) body:not([class*="consent-modal"]) li .footer__link:has-text(Ustawienia plików cookie)
 comfortum.pl,dywany.dywilan.pl,powiatkutno.eu,umed.pl###ppc_box.ppc_box
 comitor.pl###rodoBoxWrap
+compri.pl##.cookie-consent-root
 computerowiec.com.pl##.m4p-cookies
 confronter.pl###cookieBarDiv
 console.cloud.google.*##.glue-cookie-notification-bar
@@ -9134,6 +9147,7 @@ diag.pl#?#div[class*="MuiPaper"]:has-text(Dbamy o Twoją prywatność)
 dictionary.cambridge.org##body > .banner.notification
 diecezjaplocka.pl###modalKlauzulaInformacyjna
 dieta.pl,jestemfit.pl##.cookies__std
+dietetycy.org.pl###mfn-consent-mode, .mfn-cookies
 dietetyk.szczecin.pl##body > div[style*="background"]:not([id], [class])
 dietlux.pl###mod286
 digitalhill.pl,fundacjawolnosci.org##.notification-panel
@@ -9220,6 +9234,7 @@ dworzeconline.pl###cookies-management, #cookies-management-icon
 dxracerkrzesla.pl###cookies-confirm
 dyktanda.pl#?##modal:has(h3:has-text(plików cookie))
 dyktanda.pl#?##modal:has-text(pliki cookie)
+dynamicreservation.com##.fixed:has([href*="privacy"])
 dywanikidosamochodu.pl,max-dywanik.pl,newstyling.pl###rdo-mask
 dzialoszyce.pl##footer ~ .modal-content
 dzialoszyn.pl,e-marcom.pl,garwolin.pl,gmina.pl,kierunekspozywczy.pl,krsystem.pl,laskarzew.pl,nowemiasto.pl,raczki.pl,wislaportal.pl,zwolen.pl###cook
@@ -9408,6 +9423,7 @@ eurodom-siedlce.pl,gsgs.pl,marbud.com.pl###js_CookiesHeader.cookies-header
 eurofrance.pl##.modCookieMessage
 europarl.europa.eu,interpretacje-podatkowe.org,slowhop.com,tesco.com,wszystkodokuchni.eu###cookie-policy
 europlytki.pl###cookies-info-container
+europutz.pl###cookiesdowncontainer
 euroreg.uw.edu.pl,isok.gov.pl##.message_div_cookie
 eurosender.com###footer + #footer-bottom + div[class^="_"]
 eurostyl.com.pl###euroCookieInfo
@@ -9561,7 +9577,7 @@ gamasalon.pl###scc_powiadomienie
 gamedot.pl##.policy_warning
 gamepedia.com###policy-notice-root
 gameplay.pl##div#CP_box
-gamerhash.com,pl.remington-europe.com,styl.fm,szukajka.tv,wizzair.com##.cookie-policy
+gamerhash.com,login.ingbank.pl,pl.remington-europe.com,styl.fm,szukajka.tv,wizzair.com##.cookie-policy
 gamet.eu###webixa-cookie-app
 gamisport.pl###nextcreBotDialog
 gardinia.pl,mactronic.pl,ogradzamy.pl##body > div[id*="cookie"]
@@ -9828,6 +9844,7 @@ inpoland.net.pl##.inpoland-privacy, .inpoland-modal-background
 insert.com.pl###privacyAndCookiePolicy
 instytutenter.pl##.mac-pop-cook
 instytutsprawobywatelskich.pl###cookie-consent-modal
+intea.pl,zuu.works##button[data-zuu-cookiesettings="data-zuu-cookiesettings"]
 integra.tarnow.net.pl,kamery.tarnow.net.pl##app-cookie-msg
 interoptyk.pl,piekary.net,salonmagiawnetrz.pl,tech-mate.pl,telewizja.silvertv.pl##.l-cookie
 interpolska.pl,kuchniadladoroslych.pl###onisoftcookie
@@ -9890,7 +9907,7 @@ jcubic.pl##.cookie-baner
 jednoslad.pl###arvlbdata > p
 jelenia.pl###alert-blue
 jelonka.com,walbrzyszek.com##.prywatnosc
-jestemzgdanska.pl,kartalodzianina.pl,kartamundurowa.pl,visitgdansk.com###cookieConsentModal
+jestemzgdanska.pl,kartalodzianina.pl,kartamundurowa.pl,visitgdansk.com,wkato.app###cookieConsentModal
 jobicon.pracuj.pl##div[class^="Cookiesstyles__Wrapper-"]
 jobkralle.pl,megapraca.pl##.co.pp
 joe.pl###j_all > div:nth-of-type(3)
@@ -10132,7 +10149,7 @@ lmbruss.pl,sklep.alablaboratoria.pl,telesystem-world.com###cover
 lnk.to,orcd.co,tix.to###modal.lnk-c-modal
 loco.pl###privacyCurtain
 login.aliorbank.pl###eccmm-root
-login.ingbank.pl###cookie-banner-region
+login.ingbank.pl###cookie-banner-region { remove: true }
 logistics.dhl##.c-cookie-disclaimer
 logitflow.pl##div[style*="fixed"]:has(a[href*="/cookies"])
 lokalna24.pl#?##jm-right .custom > table:has-text(RODO)
@@ -10255,7 +10272,6 @@ mercedes-benz.pl###emb-cp-overlay
 mercure.com##.is-ready
 merida.com.pl##.ball-cookie
 merlin.pl##.merlin-legal-note
-merxu.com##.mxu-cookie-consent
 messenger.com,meta.com##div[data-cookiebanner="banner"]
 meteo.org.pl##.f > .em
 meteo.waw.pl###cookies-note
@@ -10353,6 +10369,7 @@ motul.com##.cookies-eu
 movino.com###gcm-cookies-info
 mp.pl###__next > footer + div[class^="sc-"]
 mp.pl###toptop
+mpcforum.pl##.ckc_bar.ckc
 mpk.lodz.pl###stpdueckmsg
 mpoint.pl##.fancybox-wrap:has(#conditions_condition)
 mpoint.pl,zbiornikinadeszczowke.com##.fancybox-overlay
@@ -10539,6 +10556,7 @@ opieka-nocna.pl,pmr-reda.pl,polozna-szczecin.pl##body > div[style*="background:"
 opieka.farm###ccb, .ccb
 opieka.farm##.cookie-btn
 opineo.pl,skapiec.pl##div#uclaInfo
+opona24.com##.detal-cookie
 opony.net###cookiefy_bar
 oponyexpress.pl##.cookie-settings-btn
 oponyexpress.pl##.fullpage-mask
@@ -10556,7 +10574,6 @@ order.site##.ConsentsBannerOverlay
 orders.porta.com.pl##.ng-isolate-scope[consent=""]
 organiczni.eu##.eu-cookies-bar-cookies-bar-settings-wrap
 organiczni.eu,reklama-wolomin.pl##.eu-cookies-bar-cookies-bar-wrap
-organizatorzyimprez.pl##body > div[style*="background"]:not([id], [class]):first-child
 origin.com###truste-banner, .origin-sitestripe
 originals24.pl###wcookie
 orle-gniazdo.pl,portalpszczelarski.pl,proslownik.pl,strefaczasu.pl##.Cooker
@@ -10574,6 +10591,7 @@ oskolaf.pl###modal-info
 oskroba.pl,putka.pl###myModalWindowX
 osm-sierpc.pl##.tm-cookies
 ospace.com.pl###private-police.private-police
+osprey-sklep.pl,quiosque.pl,sklep-columbia.pl,trekkersport.com.pl###gdprCookieBar, .mst-gdpr__cookie-bar-wrapper
 ostrorog.pl##.div_loader
 ostrowiecnr1.pl###iopp
 ostrowmaz.com###cookies_notification
@@ -10838,6 +10856,7 @@ przedszkolowo.pl###cookie-agree-bar
 przeklad24.pl##body > div:first-child > p:only-child
 przekroj.pl##div.is-shown.js-modal.modal__content:first-of-type
 przelewy24.pl##.footer #renew
+przelewy24.pl#?#a[id][href^="#!"]:has-text(Zmień swoją zgodę)
 przelewy24.pl,zlotyaniol.pl###policy_container
 przemyslprzyszlosci.gov.pl##._consent-simple
 przepisyjoli.com##.CookieModalContainer
@@ -10873,7 +10892,6 @@ qnap.com###cookie-policy-notification
 qsystems.pl##div[class*="stopka"] ~ div[id^="macpopup"]
 qualitylife.pl###text-5
 quer.pl##div[style="top:0;width:100%;background:#0a0e10;color:#f2f2f2;font-size:10px;text-align:center"]
-quiosque.pl,sklep-columbia.pl,trekkersport.com.pl###gdprCookieBar.mst-gdpr__cookie-bar-wrapper
 quiosque.pl,tolpa.pl###cookie-notification-block
 quizme.pl,quizowa.pl###modal-consent, .iziModal-overlay
 r-gol.com###cookieBan
@@ -10881,7 +10899,6 @@ r.pl###cookiesModal.rodo-alert
 rachunekofe.pkopte.pl##.alert-popup
 rachunkowosc.com.pl###cookie_popups
 radio-internetowe.com###cc
-radio.bialystok.pl#@#div.row:nth-of-type(13) > div.columns.small-12.medium-6.large-4:nth-of-type(n+3):nth-of-type(-n+4), .footer2 .text-left.columns > .links2, div.row:nth-of-type(4) > div.columns.large-4:nth-of-type(5)
 radioemu.com##div#footer ~ div#cc
 radiogdansk.pl,radioram.pl,radiowroclaw.pl,ticketclub.pl###rodoModal:not([style*="padding-right"])
 radiogol.pl##.hustle-modal-message
@@ -11199,6 +11216,7 @@ super-siodemka.pl###div-cookie-acceptance
 superhuman.com###transcend-consent-manager
 supermedia.pl##.cookies-banner_component
 supermenu.com.pl###spu-553
+superpharm.pl##.cky-consent-container, .cky-overlay
 supersklep.pl###privacyModal
 support.kaspersky.com###gdprbar
 support.satel.pl##.attention_wall
@@ -11380,6 +11398,7 @@ verseo.pl##.footer-privacy-menu > [href="#"]
 verseo.pl##a[onclick="event.preventDefault(); cookiefirst_show_settings();"]
 viagogo.pl###app > div.Toastify ~ div:empty
 viagogo.pl###app > div.Toastify ~ div:empty + div[class*=" "]
+vibecoding.pl###raba-consent
 victoria-niemodlin.pl##body > table:has(.end a[href*="/polityka"])
 victoria-niemodlin.pl##body > table:has([class*="end"] a[href*="/rodo."])
 videolan.org###uecookies
@@ -11459,6 +11478,7 @@ witryna.pl##div[class][style][data-cookie-path]
 wittchen.com##.footer__cookie-alert--wrapper
 wix.com###cookieNotificationBannerWrapper
 wizytowki4you.pl##smq-popup
+wkato.app###cookieConsentButton
 wlc.pl###sgpb-popup-dialog-main-div-wrapper
 wlc.pl##.sgpb-popup-overlay
 wlin.pl###footer > #footer_text
@@ -11565,6 +11585,7 @@ ztedevices.com##.as-cookie
 ztloczni.pl##.modulesden-cookies-bar
 ztm.waw.pl##.page-consent
 zus.pl###main-cookie-dialog
+zuu.works###zt-consent
 zwg.pl#?#.main-bg table[width="100%"]:has(> tbody > tr > .capmain:has-text(/^(Klauzura informacyjna RODO|Powitanie)$/))
 zwg.pl#?#.main-bg table[width="100%"]:has(> tbody > tr > .capmain:has-text(/^(Klauzura informacyjna RODO|Powitanie)$/)) + table.spacer[width="100%"]
 zwrotzalot.pl##.cookies-banner-overlay-original
@@ -11817,6 +11838,7 @@ pl/tcf/cookie.js$script,domain=pl
 ###politykaCookieWrapper:not(body, html)
 ###politykarodo:not(body, html)
 ###Qookie:not(body, html)
+###recallCookieSettings
 ###rodo-layer:not(body, html)
 ###rodo-popup:not(body, html, .fade, .modal)
 ###rodo_all:not(body, html)
@@ -12728,8 +12750,6 @@ visa.pl#@##CookieReportsPanel
 !@
 !@
 !@ Bugi ELC
-!dji-polska.pl,grupabiwakowa.pl,mamstartup.pl,nowymarketing.pl,sense7.eu,wskoczpokase.pl#@##cmplz-cookiebanner-container
-!dji-polska.pl,grupabiwakowa.pl,mamstartup.pl,nowymarketing.pl,sense7.eu,wskoczpokase.pl#@##cmplz-manage-consent
 ###acceptCookie:not(button)
 ###cookieBanner:not(.cb-show)
 ###gdpr_consent:not([class*="form"], [class*="module"])
@@ -12771,7 +12791,7 @@ visa.pl#@##CookieReportsPanel
 @@||usercentrics.eu^$script,subdocument,xmlhttprequest,domain=aldi.pl
 ~dolomitienergia.it##.cookies-wrapper:not([class*="pum-field"])
 ~pl##body:lang(pl).cookie-overlay-active::after
-3-a.eu,archicom.pl,brzozowa21.pl,campery-zlotniccy.pl,galeriakatowicka.eu,it-dev.eu,medispirant.pl,ministerstwotajemnic.pl,shootingcracow.com,smlstudio.pl,sosnowiec.pl,wielkimitcholesterolu.pl##.modal-cacsp-position
+3-a.eu,archicom.pl,brzozowa21.pl,campery-zlotniccy.pl,galeriakatowicka.eu,it-dev.eu,medispirant.pl,ministerstwotajemnic.pl,poradnikinzyniera.pl,shootingcracow.com,smlstudio.pl,sosnowiec.pl,wielkimitcholesterolu.pl##.modal-cacsp-position
 account.transportgzm.pl#@#.mdc-dialog
 acogo.pl,lajtmobile.pl#@#.elementor-popup-modal
 ad-site.pl,fesswybitnie.com,infogliwice.pl,nauka.rocks,okna-sandra.pl,optyk-maxima.pl,skladaniekomputera.pl,webniusy.com##div[id^="ct-ultimate-gdpr-cookie"]:is([id$="-modal"], [id$="-open"], [id$="popup"])
@@ -12931,6 +12951,7 @@ hurt.com.pl,nat.pl#@#.cookieContent:not(body, html)
 iglotex.pl,maxelektro.pl,media2.pl#@##cookie-info:not(body, html)
 iglotex.pl,mcdonalds.pl,ose.gov.pl,san.edu.pl#@#.cookies:not(body, html, #page, #container, .popup-newsletter, .js-cookies, .wrapper)
 kupbilecik.pl,liderlamp.pl,panbilet.pl,targikielce.pl,wins.pl#@#.cookie-container:not(body, html)
+login.ingbank.pl#@##cookie-banner-region
 maxizoo.pl,vod3.pl#@##cookie-banner:not(body, html)
 mazda-od-reki.pl#@##cookie-widget:not(body, html)
 memo-book.pl,zagojeni.pl#@#.rodo-overlay:not(body, html)
@@ -13064,13 +13085,6 @@ wielkopolska.tv#@##floating-player
 ! Codename: Pop-ups - supplement
 ||mailerlite.com^$3p,important,domain=beitadmin.pl
 !@ >>>>>>>> popupy_suplement + https://raw.githubusercontent.com/FiltersHeroes/PolishSocialCookiesFiltersDev/master/sections/adblock_social_list/uBO_AG/popupy_suplement.txt
-!atakto.pl,mytrendyphone.pl##div[id^="om-holder-campaign-"].om-holder-fixed.om-holder
-!auto-swiat.pl,businessinsider.com.pl,fakt.pl,komputerswiat.pl,medonet.pl,newsweek.pl,noizz.pl,onet.pl,plejada.pl##.tp-body-scroll-prevented[class]:style(touch-action: auto !important)
-!auto-swiat.pl,businessinsider.com.pl,fakt.pl,komputerswiat.pl,medonet.pl,newsweek.pl,noizz.pl,onet.pl,plejada.pl##.tp-modal, .tp-backdrop
-!auto-swiat.pl,businessinsider.com.pl,fakt.pl,komputerswiat.pl,medonet.pl,newsweek.pl,noizz.pl,onet.pl,plejada.pl##.tp-modal-open[class]:style(position: static !important; overflow-y: auto !important)
-!auto-swiat.pl,businessinsider.com.pl,fakt.pl,komputerswiat.pl,medonet.pl,newsweek.pl,noizz.pl,onet.pl,plejada.pl##.tp-scroll-prevented[class]:style(overflow-y: auto !important; touch-action: auto !important)
-!instytutozonoterapii.pl##.popmake-overlay[data-popmake*="zapisz-sie-do-newslettera"]
-!kreatywna-europa.eu##.pum[data-popmake*="newsletter"]
 a2mobile.pl##.relative.modal, .z-40.inset-0.fixed
 a2mobile.pl,blog-daneosobowe.pl,brakeparts.pl,bukmacherstwo.info,endo.pl,epione.pl,gomobi.pl,hairbyjul.pl,hrstandard.pl,leaselink.pl,linux-magazine.pl,marfafashion.com,market24.com.pl,mspdion.org.pl,mwik.pila.pl,nagaba.pl,nck.pl,niedziela.pl,niepodlewam.pl,nowyobywatel.pl,ogrodzenia24.eu,polferries.pl,polskiekoldry.pl,poradnik-dyrektora.pl,porcelanaart.pl,premiummobile.pl,quiosque.pl,sanbetdevelopment.pl,techmlek.com.pl,trespass.pl,yerbador.pl,zabawki.esklep.info,zabka.pl,zegarkiipasja.pl##:root:style(overflow-y: auto !important)
 abrakadabra.sklep.pl,alesoczewki.com,all4home.pl,confronter.pl,dedekor.pl,dragonmask.pl,e-sas.pl,ekodrogeria.pl,fmmobile.pl,giacomo.pl,kamami.pl,karo.waw.pl,linux-magazine.pl,mensahome.eu,nagaba.pl,narzedziak.pl,nck.pl,niedziela.pl,ogladajanime.pl,onedaymore.pl,poradnik-dyrektora.pl,prnews.pl,przemysl.pl,quiosque.pl,sklep.polmarkus.com.pl,sklepkamil.pl,testerzy.pl,ubraniadooddania.pl,wificalling-volte.pl,wynagrodzenia.pl,zadowolenie.pl##.modal-backdrop
@@ -13115,6 +13129,8 @@ citybuzz.pl,stylowamoda.pl,topplant.pl##.pum-open:style(overflow: auto !importan
 citybuzz.pl,stylowamoda.pl,topplant.pl##:root.pum-open body > [aria-hidden]:style(padding-right: 0 !important)
 citybuzz.pl,stylowamoda.pl,topplant.pl##:root.pum-open:style(overflow: auto !important)
 doktormonika.pl##+js(set-cookie, popup-closed, true)
+doz.pl##.product-added.popup
+doz.pl##html.no-scroll:style(overflow-y: auto !important)
 dragonmask.pl##body:not(.modal-open) .newsletter-modal
 drogeria-ekologiczna.pl,epione.pl,fifishop.pl,pch24.pl,royalpark.pl,sklepzrowerami.pl,swiece-zaplonowe.pl##.fancybox-lock:style(overflow-y: auto !important; margin-right: 0 !important)
 dziennikprawny.pl##body[style]:style(overflow-y: auto !important; height: unset !important)
@@ -13655,7 +13671,6 @@ dziary.com##.ps-container:style(overflow: auto !important)
 dziary.com##.ps-scrollbar-y-rail
 e-monki.pl##.col_2 > p > img[src="images/emonki11.jpg"]:style(max-width: 100%; padding-top: 10px)
 ebay.pl###desc_ifr:style(width: 100% !important)
-ebooki.nowaera.pl##html:has(> body + iframe:not([src])) { will-change: unset !important; transform: none !important }
 egami-image.com##form input:style(color: white !important)
 embed.reddit.com##a:has(shreddit-player):remove-attr(href)
 embed.reddit.com##shreddit-player:remove-attr(autoplay)
@@ -13852,7 +13867,7 @@ polishannoyancefilters.netlify.app##+js(set, pafDetect, true)
 wielkopolska.tv#@##floating-player
 !#endif
 ! Filtry potrzebne przed RTM
-zakupy.auchan.pl#@#:root[style], body[style]:style(overflow-y: auto !important)
+!
 !
 !
 !@ >>>>>>>> https://raw.githubusercontent.com/PolishRoboDogHouse/polish-ads-filter/RTM/cookies_filters/cookies_uB_AG.txt
@@ -13952,8 +13967,8 @@ allegro.pl,allegrolokalnie.pl##.main-wrapper:style(scrollbar-gutter: auto !impor
 allegro.pl,allegrolokalnie.pl##div[data-analytics-category="allegro.gdpr.consents"], div[data-analytics-category="allegro.rodo.consents"]
 allegro.pl,allegrolokalnie.pl,erli.pl,softpos.eu,talentdays.pl##body[class]:style(overflow-y: auto !important)
 allegrolokalnie.pl###opbox-gdpr-consents-modal
-allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl###cc-main, #cc--main, .cookie-settings, button[data-cc="show-preferencesModal"], #cookie-button
-allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl##:root[class]:is(.show--consent, .show-consent), :root[class]:is(.show--consent, .show-consent) body:style(overflow-y: auto !important)
+allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,dozegarka.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,leclerc-online.pl,leclerc.com.pl,leclercdrive.lublin.pl,leclerckatowice24.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl###cc-main, #cc--main, .cookie-settings, button[data-cc="show-preferencesModal"], #cookie-button
+allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,dozegarka.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,leclerc-online.pl,leclerc.com.pl,leclercdrive.lublin.pl,leclerckatowice24.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl##:root[class]:is(.show--consent, .show-consent), :root[class]:is(.show--consent, .show-consent) body:style(overflow-y: auto !important)
 alsen.pl,kakto.pl###RodoCookiesInfoFirst, .cookie-modal ~ .modal-backdrop
 altoserwis.pl,brzozowa13a.pl,mojaprzychodnia.com,nora.plichta.com.pl,papa-dance.pl###screen_popup_wrapper:has(#c00kie-popup)
 altoserwis.pl,brzozowa13a.pl,mojaprzychodnia.com,nora.plichta.com.pl,papa-dance.pl##.open-c00kie-settings
@@ -14016,12 +14031,15 @@ babyland.pl###xf-modal, .modal-backdrop
 baptysci.pl,powiatslawno.pl,szkolawielgus.pl,szpitalnawrzesinie.pl,umig.olkusz.pl##.gafancybox-overlay-fixed.gafancybox-overlay
 barbara.net.pl##.modal:has-text(RODO)
 barbara.net.pl,conversion.pl,dane.gov.pl,dyzurnet.pl,gertbhp.pl,makro.pl,qa-stack.pl##.modal-backdrop
+baumit.pl##.cookie-v3
+baumit.pl##a[onclick="return openCookie()"]
+baumit.pl##body.cookie-v3-open:style(overflow-y: auto !important)
 bbcpolska.com###home:style(padding-top: 0 !important)
 bebiprogram.pl,bobovita.pl##+js(set-cookie, cookie_necessary, 1)
 beko.com,burgerking.pl,bydgoszczak.pl,drogeriapigment.pl,katowiczak.pl,ksiaznicapodlaska.pl,lyko.com,nat.pl,podlaskie.eu,pozbruk.pl,siepomaga.pl,smsapi.pl,spidersweb.pl,starachowice.eu,tme.eu,trzymajsiecieplo.pl,viennahouse.com,vod3.pl,wmeritum.pl##body[style]:style(overflow-y: auto !important)
 beko.pl##.cookies-margin:style(top: 0 !important)
-beskidzka24.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,grupafachowiec.eu,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl##.cli-barmodal-open:style(overflow-y: auto !important; padding-right: 0 !important; margin-right: 0 !important)
-beskidzka24.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl###cookie-law-info-bar, #cookie-law-info-again, .cli-modal-backdrop, .cli-popupbar-overlay, .wt-cli-cookie-bar-container, #cliSettingsPopup
+beskidzka24.pl,betelgoldap.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,grupafachowiec.eu,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl##.cli-barmodal-open:style(overflow-y: auto !important; padding-right: 0 !important; margin-right: 0 !important)
+beskidzka24.pl,betelgoldap.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl###cookie-law-info-bar, #cookie-law-info-again, .cli-modal-backdrop, .cli-popupbar-overlay, .wt-cli-cookie-bar-container, #cliSettingsPopup
 bezpluga.pl,ckl.pl,dlahandlu.pl,eecpoland.eu,farmer.pl,frsih.pl,housemarket.pl,infodent24.pl,mckkatowice.pl,portalsamorzadowy.pl,portalspozywczy.pl,promocjada.pl,propertydesign.pl,propertynews.pl,ptwp.pl,pulshr.pl,rynekaptek.pl,rynekseniora.pl,rynekzdrowia.pl,sadyogrody.pl,spodekkatowice.pl,wnp.pl##.windowOpen:style(overflow-y: auto !important)
 bgk.pl##.dp--cookie-consent:style(overflow-y: auto !important)
 bgk.pl##.floating.cc-window, body.dp--cookie-consent::before
@@ -15273,13 +15291,6 @@ wielkopolska.tv#@##floating-player
 ! Codename: Pop-ups - supplement
 ||mailerlite.com^$3p,important,domain=beitadmin.pl
 !@ >>>>>>>> popupy_suplement + https://raw.githubusercontent.com/FiltersHeroes/PolishSocialCookiesFiltersDev/master/sections/adblock_social_list/uBO_AG/popupy_suplement.txt
-!atakto.pl,mytrendyphone.pl##div[id^="om-holder-campaign-"].om-holder-fixed.om-holder
-!auto-swiat.pl,businessinsider.com.pl,fakt.pl,komputerswiat.pl,medonet.pl,newsweek.pl,noizz.pl,onet.pl,plejada.pl##.tp-body-scroll-prevented[class]:style(touch-action: auto !important)
-!auto-swiat.pl,businessinsider.com.pl,fakt.pl,komputerswiat.pl,medonet.pl,newsweek.pl,noizz.pl,onet.pl,plejada.pl##.tp-modal, .tp-backdrop
-!auto-swiat.pl,businessinsider.com.pl,fakt.pl,komputerswiat.pl,medonet.pl,newsweek.pl,noizz.pl,onet.pl,plejada.pl##.tp-modal-open[class]:style(position: static !important; overflow-y: auto !important)
-!auto-swiat.pl,businessinsider.com.pl,fakt.pl,komputerswiat.pl,medonet.pl,newsweek.pl,noizz.pl,onet.pl,plejada.pl##.tp-scroll-prevented[class]:style(overflow-y: auto !important; touch-action: auto !important)
-!instytutozonoterapii.pl##.popmake-overlay[data-popmake*="zapisz-sie-do-newslettera"]
-!kreatywna-europa.eu##.pum[data-popmake*="newsletter"]
 a2mobile.pl##.relative.modal, .z-40.inset-0.fixed
 a2mobile.pl,blog-daneosobowe.pl,brakeparts.pl,bukmacherstwo.info,endo.pl,epione.pl,gomobi.pl,hairbyjul.pl,hrstandard.pl,leaselink.pl,linux-magazine.pl,marfafashion.com,market24.com.pl,mspdion.org.pl,mwik.pila.pl,nagaba.pl,nck.pl,niedziela.pl,niepodlewam.pl,nowyobywatel.pl,ogrodzenia24.eu,polferries.pl,polskiekoldry.pl,poradnik-dyrektora.pl,porcelanaart.pl,premiummobile.pl,quiosque.pl,sanbetdevelopment.pl,techmlek.com.pl,trespass.pl,yerbador.pl,zabawki.esklep.info,zabka.pl,zegarkiipasja.pl##:root:style(overflow-y: auto !important)
 abrakadabra.sklep.pl,alesoczewki.com,all4home.pl,confronter.pl,dedekor.pl,dragonmask.pl,e-sas.pl,ekodrogeria.pl,fmmobile.pl,giacomo.pl,kamami.pl,karo.waw.pl,linux-magazine.pl,mensahome.eu,nagaba.pl,narzedziak.pl,nck.pl,niedziela.pl,ogladajanime.pl,onedaymore.pl,poradnik-dyrektora.pl,prnews.pl,przemysl.pl,quiosque.pl,sklep.polmarkus.com.pl,sklepkamil.pl,testerzy.pl,ubraniadooddania.pl,wificalling-volte.pl,wynagrodzenia.pl,zadowolenie.pl##.modal-backdrop
@@ -15324,6 +15335,8 @@ citybuzz.pl,stylowamoda.pl,topplant.pl##.pum-open:style(overflow: auto !importan
 citybuzz.pl,stylowamoda.pl,topplant.pl##:root.pum-open body > [aria-hidden]:style(padding-right: 0 !important)
 citybuzz.pl,stylowamoda.pl,topplant.pl##:root.pum-open:style(overflow: auto !important)
 doktormonika.pl##+js(set-cookie, popup-closed, true)
+doz.pl##.product-added.popup
+doz.pl##html.no-scroll:style(overflow-y: auto !important)
 dragonmask.pl##body:not(.modal-open) .newsletter-modal
 drogeria-ekologiczna.pl,epione.pl,fifishop.pl,pch24.pl,royalpark.pl,sklepzrowerami.pl,swiece-zaplonowe.pl##.fancybox-lock:style(overflow-y: auto !important; margin-right: 0 !important)
 dziennikprawny.pl##body[style]:style(overflow-y: auto !important; height: unset !important)
@@ -15864,7 +15877,6 @@ dziary.com##.ps-container:style(overflow: auto !important)
 dziary.com##.ps-scrollbar-y-rail
 e-monki.pl##.col_2 > p > img[src="images/emonki11.jpg"]:style(max-width: 100%; padding-top: 10px)
 ebay.pl###desc_ifr:style(width: 100% !important)
-ebooki.nowaera.pl##html:has(> body + iframe:not([src])) { will-change: unset !important; transform: none !important }
 egami-image.com##form input:style(color: white !important)
 embed.reddit.com##a:has(shreddit-player):remove-attr(href)
 embed.reddit.com##shreddit-player:remove-attr(autoplay)
@@ -16058,7 +16070,7 @@ polishannoyancefilters.netlify.app##+js(set, pafDetect, true)
 wielkopolska.tv#@##floating-player
 !#endif
 ! Filtry potrzebne przed RTM
-zakupy.auchan.pl#@#:root[style], body[style]:style(overflow-y: auto !important)
+!
 !
 !
 !@ >>>>>>>> https://raw.githubusercontent.com/PolishRoboDogHouse/polish-ads-filter/RTM/cookies_filters/cookies_uB_AG.txt
@@ -16158,8 +16170,8 @@ allegro.pl,allegrolokalnie.pl##.main-wrapper:style(scrollbar-gutter: auto !impor
 allegro.pl,allegrolokalnie.pl##div[data-analytics-category="allegro.gdpr.consents"], div[data-analytics-category="allegro.rodo.consents"]
 allegro.pl,allegrolokalnie.pl,erli.pl,softpos.eu,talentdays.pl##body[class]:style(overflow-y: auto !important)
 allegrolokalnie.pl###opbox-gdpr-consents-modal
-allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl###cc-main, #cc--main, .cookie-settings, button[data-cc="show-preferencesModal"], #cookie-button
-allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl##:root[class]:is(.show--consent, .show-consent), :root[class]:is(.show--consent, .show-consent) body:style(overflow-y: auto !important)
+allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,dozegarka.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,leclerc-online.pl,leclerc.com.pl,leclercdrive.lublin.pl,leclerckatowice24.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl###cc-main, #cc--main, .cookie-settings, button[data-cc="show-preferencesModal"], #cookie-button
+allnutrition.pl,argali.com.pl,bemowo.um.warszawa.pl,bialawydra.pl,clean360.pl,cobbo.pl,dietly.pl,dozegarka.pl,e-podonails.com,gastroprofit.pl,help4skin.pl,kasinaski.pl,kurzagora.pl,leclerc-online.pl,leclerc.com.pl,leclercdrive.lublin.pl,leclerckatowice24.pl,loteriaeuro.com.pl,lovekrakow.pl,mediccentre.pl,medicshop.pl,mrgugu.com,nerro.sklep.pl,pakomat.pl,panwybierak.pl,petrostar.pl,plomienswiec.pl,podravka.pl,pragapld.um.warszawa.pl,premiumtech.pl,readspeaker.com,restaurantclub.pl,rolmax-sklep.pl,rolnet.pl,rweek.pl,sfd.pl,skleppodlaskachata.pl,slotwinyarena.pl,store.goorder.pl,sugarcubes.pl,twojpsycholog.pl,zteshop.pl##:root[class]:is(.show--consent, .show-consent), :root[class]:is(.show--consent, .show-consent) body:style(overflow-y: auto !important)
 alsen.pl,kakto.pl###RodoCookiesInfoFirst, .cookie-modal ~ .modal-backdrop
 altoserwis.pl,brzozowa13a.pl,mojaprzychodnia.com,nora.plichta.com.pl,papa-dance.pl###screen_popup_wrapper:has(#c00kie-popup)
 altoserwis.pl,brzozowa13a.pl,mojaprzychodnia.com,nora.plichta.com.pl,papa-dance.pl##.open-c00kie-settings
@@ -16222,12 +16234,15 @@ babyland.pl###xf-modal, .modal-backdrop
 baptysci.pl,powiatslawno.pl,szkolawielgus.pl,szpitalnawrzesinie.pl,umig.olkusz.pl##.gafancybox-overlay-fixed.gafancybox-overlay
 barbara.net.pl##.modal:has-text(RODO)
 barbara.net.pl,conversion.pl,dane.gov.pl,dyzurnet.pl,gertbhp.pl,makro.pl,qa-stack.pl##.modal-backdrop
+baumit.pl##.cookie-v3
+baumit.pl##a[onclick="return openCookie()"]
+baumit.pl##body.cookie-v3-open:style(overflow-y: auto !important)
 bbcpolska.com###home:style(padding-top: 0 !important)
 bebiprogram.pl,bobovita.pl##+js(set-cookie, cookie_necessary, 1)
 beko.com,burgerking.pl,bydgoszczak.pl,drogeriapigment.pl,katowiczak.pl,ksiaznicapodlaska.pl,lyko.com,nat.pl,podlaskie.eu,pozbruk.pl,siepomaga.pl,smsapi.pl,spidersweb.pl,starachowice.eu,tme.eu,trzymajsiecieplo.pl,viennahouse.com,vod3.pl,wmeritum.pl##body[style]:style(overflow-y: auto !important)
 beko.pl##.cookies-margin:style(top: 0 !important)
-beskidzka24.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,grupafachowiec.eu,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl##.cli-barmodal-open:style(overflow-y: auto !important; padding-right: 0 !important; margin-right: 0 !important)
-beskidzka24.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl###cookie-law-info-bar, #cookie-law-info-again, .cli-modal-backdrop, .cli-popupbar-overlay, .wt-cli-cookie-bar-container, #cliSettingsPopup
+beskidzka24.pl,betelgoldap.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,grupafachowiec.eu,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl##.cli-barmodal-open:style(overflow-y: auto !important; padding-right: 0 !important; margin-right: 0 !important)
+beskidzka24.pl,betelgoldap.pl,czyodebrac.pl,czytajsklad.com,ddz24.eu,eko-asklepios.pl,enerad.pl,klubspatif.pl,koicosmetics.pl,konecki24.pl,ktodzwonil.com.pl,oftal-koralewscy.pl,opieka.farm,receptaulekarza.pl,regioneo.pl,rykoszet.info,skarzyski.eu,starachowicki.eu,straganzdrowia.pl,swiat-drzwi.pl,szydlowiecki.eu,tarczynskiarenawroclaw.pl,techno-senior.com,thesport.pl,verco.com.pl,wiadomosci-lodz.pl,wykryjangine.pl,zieleniec.pl###cookie-law-info-bar, #cookie-law-info-again, .cli-modal-backdrop, .cli-popupbar-overlay, .wt-cli-cookie-bar-container, #cliSettingsPopup
 bezpluga.pl,ckl.pl,dlahandlu.pl,eecpoland.eu,farmer.pl,frsih.pl,housemarket.pl,infodent24.pl,mckkatowice.pl,portalsamorzadowy.pl,portalspozywczy.pl,promocjada.pl,propertydesign.pl,propertynews.pl,ptwp.pl,pulshr.pl,rynekaptek.pl,rynekseniora.pl,rynekzdrowia.pl,sadyogrody.pl,spodekkatowice.pl,wnp.pl##.windowOpen:style(overflow-y: auto !important)
 bgk.pl##.dp--cookie-consent:style(overflow-y: auto !important)
 bgk.pl##.floating.cc-window, body.dp--cookie-consent::before
@@ -17401,17 +17416,27 @@ pl##.mm-page > .cookies
 !
 !
 ! Specyficzne filtry ukrywające
+ab-partners.pl,al-lago.pl,aleje-smaku-katowice.skubacz.pl,apteka-amica.pl,ballettopizza.pl,barfoodporn.pl,barmlecznykukuryku.pl,bezglutenowyhert.pl,biblioteka.bydgoszcz.pl,bispol.pl,bmi-online.pl,choiceqr.com,cmp.med.pl,czystepowietrze.gov.pl,dlaroslin.pl,dobrekupony.pl,domzdrowia.pl,ekoahimsa.pl,finishparkiet.pl,fon-pizza.skubacz.pl,framire.pl,fresh-market.pl,gls-group.com,grappalodz.pl,grubybenek.pl,ichgcp.net,kmag.pl,kolobrzeg.info.pl,kontomaniak.pl,lagondola.pl,lavineria.pl,meblearkadius.pl,medexpress.pl,mobene.pl,montersi.pl,nbp.pl,nutrend.pl,omnires.com,piekielkopuchaczow.pl,pitstoppizza.pl,pizza-caffe.pl,pizzanawypasie.pl,pizzapaolo.pl,pizzasky.pl,pizzaujana.pl,pizzawinchester.pl,pizzazradosci.pl,pizzeria-mammamia.pl,pizzeria-simon.pl,pizzeriajedynka.pl,pizzeriajerry.pl,pizzeriakamera.pl,pizzeriaraptorius.pl,pizzeriastettin.pl,pizzeriaudziewczyn.pl,pomocdrogowa.info,rekinysukcesu.pl,rolmar.pl,shaushka.pl,sklep.incola.com.pl,snowboard-online.pl,swis-shop.pl,totaldeco.pl,tricolorepizza.pl,twisto.pl,ukucharek.com.pl,upajdydabrowka.pl,winogratka.pl,wodzilla.pl,wokandroll.pl,xlap24.pl###cc-main, #cc--main, .cookie-settings, button[data-cc="show-preferencesModal"], #cookie-button
 andrychow.eu,gazetkipromocyjne.net,kamienieczabkowicki.eu,kreatywna-europa.eu,kujawy.info,planetamarvel.net,ponglish.eu,wielkopolska.travel##.pea_cook_wrapper
+aniagemma.com,bboptic.com,davezameryki.pl##.consent-banner-root
 biostopa.pl,dla-przemyslu.pl,flowshop.pl,glowackivet.pl,gsm-hurt.pl,instalpv.pl,japanstore.pl,mango.pl,maxmoto.pl,narzedzia.net.pl,narzedziadlafachowca.pl,obuwiejoanna.pl,ori-vet.pl,picturewall.pl,prezentidealny.com,rowery-colex.pl,rozaria.pl,ski24.pl,skiteam.pl,sklep.centrumzdrowegowlosa.pl,sklep.greenservice.pl,sklep.moto-agro.pl,sklep.ntt.pl,sklep.party,sklep.rajan.com.pl,sklepchojnacki.pl,supon.rzeszow.pl,swiat-bonsai.pl,tvokazje.pl##:root > body div:is(#x13eucookies, .x13eucookies)
+bnpparibas.pl###kg-cookie-content.kg-cookie-content
 chatgpt.com##dialog[class*="cookieOverlay"] { remove: true }
 citysklep.pl,legalniewsieci.pl,rolma.pl###cookie-modal-wrapper
 domfilmowy.pl##div[data-mesh-id^="SITE_FOOTER"] > div[data-mesh-id^="SITE_FOOTER"] > div > p + p > span:only-child
 e-hotelarz.pl,e-restauracja.com,e-stacjapaliw.pl,farmanoe.pl,grene.pl,imid.med.pl,marketing-automation.pl,nowaosada.pl,passa.media.pl,polskijubiler.pl,przegladlokalny.eu,rynek-turystyczny.pl,salesmanago.pl,turek.net.pl,vilohome.com,wiescisokolowskie.pl,zabkagroup.com##.popup
 ekodrogeria.pl###RodoCookiesInfoFirst, .modal-backdrop
 flycarp.pl,magazif.com,szalony.pl###flexiblecookies_container
+gamerhash.com,pl.remington-europe.com,styl.fm,szukajka.tv,wizzair.com##.cookie-policy
+jestemzgdanska.pl,kartalodzianina.pl,kartamundurowa.pl,visitgdansk.com###cookieConsentModal
 kd.eb2b.com.pl##.show.fade.modal-backdrop
+login.ingbank.pl###cookie-banner-region
+merxu.com##.mxu-cookie-consent
 mobilitynews.pl,mobilitytrends.pl,techtradeshow.pl##.politic-cookie
+organizatorzyimprez.pl##body > div[style*="background"]:not([id], [class]):first-child
 payukraine.com##.mainscreen_cookies
+quiosque.pl,sklep-columbia.pl,trekkersport.com.pl###gdprCookieBar.mst-gdpr__cookie-bar-wrapper
+radio.bialystok.pl#@#div.row:nth-of-type(13) > div.columns.small-12.medium-6.large-4:nth-of-type(n+3):nth-of-type(-n+4), .footer2 .text-left.columns > .links2, div.row:nth-of-type(4) > div.columns.large-4:nth-of-type(5)
 sklep.poradnikogrodniczy.pl##.privacy-box
 stompel.pl##.customCsInfo
 www.eset.com###manage-cookies
@@ -17442,6 +17467,7 @@ www.eset.com###manage-cookies
 ! Bugi ELC
 !dji-polska.pl,grupabiwakowa.pl,mamstartup.pl,nowymarketing.pl,sense7.eu,wskoczpokase.pl#@##cmplz-cookiebanner-container
 !dji-polska.pl,grupabiwakowa.pl,mamstartup.pl,nowymarketing.pl,sense7.eu,wskoczpokase.pl#@##cmplz-manage-consent
+3-a.eu,archicom.pl,brzozowa21.pl,campery-zlotniccy.pl,galeriakatowicka.eu,it-dev.eu,medispirant.pl,ministerstwotajemnic.pl,shootingcracow.com,smlstudio.pl,sosnowiec.pl,wielkimitcholesterolu.pl##.modal-cacsp-position
 !
 !
 ! Specyficzne filtry usuwające ABP
@@ -37625,6 +37651,267 @@ youtube.com##ytm-reel-shelf-renderer
 youtube.com#?#yt-tab-shape.ytTabShapeHostClickable.ytTabShapeHost > .ytTabShapeTab:has-text(Shorts)
 youtube.com##ytm-shorts-lockup-view-model-v2
 ! ---- source: https://hole.cert.pl/domains/v2/domains_adblock.txt ----
+||ledgarix-shop.pages.dev^$all
+||astralgsm.com^$all
+||blaugscroc.casa^$all
+||alebilet.4shv957whdvs267sv73vw.cfd^$all
+||underhosta.casa^$all
+||blicktitol.casa^$all
+||outletklockow.pl^$all
+||smartdomownia.pl^$all
+||signal-lispro-2u.net^$all
+||diversotti.casa^$all
+||plcpdx.top^$all
+||204-168-249-21.cprapid.com^$all
+||pizzirelat.casa^$all
+||worldaxisai.com^$all
+||zorypto-ai.com^$all
+||sale.everydaydeals.sbs^$all
+||truly5-necessitatibus44.cfd^$all
+||orvethatm.net^$all
+||stakefjord-ai-dk.com^$all
+||yucinai.com^$all
+||yelumalaruneven.com^$all
+||plplatform.net^$all
+||panorrifat.casa^$all
+||recteconfe.casa^$all
+||leone-store.shop^$all
+||reystoteio.org^$all
+||sterpomnozarnia.org^$all
+||tradegpt-ai.net^$all
+||nordhaven-gpt.net^$all
+||epitocesar.casa^$all
+||truly1-at52.cfd^$all
+||allegro.plcpdx.top^$all
+||vortibencr.casa^$all
+||fidlemonvexor.com^$all
+||dephltrott.casa^$all
+||ruolidefen.casa^$all
+||rimbrsghia.casa^$all
+||allegrolokalnie.dexpo.click^$all
+||truly4-neque59.cfd^$all
+||prolesolfe.casa^$all
+||estimbirad.casa^$all
+||regulsoffr.casa^$all
+||helmorixy-app-pro.pages.dev^$all
+||plcpdg.top^$all
+||illapax.click^$all
+||lidlpl.otosy.shop^$all
+||allegro.plcpdg.top^$all
+||misanancho.casa^$all
+||scenamutua.casa^$all
+||vantasperm.casa^$all
+||truly8-autem31.cfd^$all
+||doctranneg.casa^$all
+||evenmon-vexis.com^$all
+||truly1-et10.cfd^$all
+||btcaldoricv394.net^$all
+||bittradeaibelgie.com^$all
+||allegrolokalnie.pl-13478dbansm23.com^$all
+||eurorominvest.net^$all
+||pl-kupteraz9123093920443002.shop^$all
+||rylkopl.shop^$all
+||ultavennode.net^$all
+||derinkarzade-ai.net^$all
+||gravitondelta.com^$all
+||r.hokaefactory.com^$all
+||unraslampe.casa^$all
+||titanimpom.casa^$all
+||permosabot.casa^$all
+||tramehedge.casa^$all
+||centrum24.erstee.work^$all
+||aukcja-71457432.cfd^$all
+||allegrolokalnie.b67f-vvg6dx-vgxr7.lol^$all
+||daskar5.cfd^$all
+||world-europe-displus.cfd^$all
+||yetopl.com^$all
+||allegrolokalnie.aukcja-71457432.cfd^$all
+||bestandigkapital-app-com.pages.dev^$all
+||allegrolokalnie.plcpdg.top^$all
+||onlineweyfikacyjny.pl^$all
+||serwer2643355.hosting-home.pl^$all
+||indiemagir.casa^$all
+||unwoncolli.casa^$all
+||overcindie.casa^$all
+||pl-13478dbansm23.com^$all
+||kategoria.online^$all
+||allegrolokalnie.kategoria.online^$all
+||brevynqell-digital.pages.dev^$all
+||finanzbotki-tech-com.pages.dev^$all
+||www.risparmiofacil.com^$all
+||regaoujatrtect.shop^$all
+||aukcja-75396284.cfd^$all
+||allegrolokalnie.aukcja-75396284.cfd^$all
+||pasurbanl.shop^$all
+||harborbdench.shop^$all
+||nexumi.shop^$all
+||foudrerendivo-shop.pages.dev^$all
+||juvthorix-shop.pages.dev^$all
+||truly6-cupiditate39.cfd^$all
+||scapusvent.casa^$all
+||disinoppug.casa^$all
+||digneamphi.casa^$all
+||ipko.netlify.app^$all
+||naxuventad-shop.pages.dev^$all
+||lidloutletstore.com^$all
+||yankeecandlebe.shop^$all
+||centrum24.erstee.site^$all
+||finlockridge-pro.pages.dev^$all
+||lidaxeuroshop.shop^$all
+||allegrolokalnie.id-327832.lat^$all
+||pintora.shop^$all
+||truly1-incidunt94.cfd^$all
+||harborsdtand.shop^$all
+||www.aqrivonel.com^$all
+||jgyscqyu.shop^$all
+||allegro.offer982590.shop^$all
+||chaplinsstore.com^$all
+||aldll.store^$all
+||invegtartu.net^$all
+||sh268wi3684sbs7gw735.cfd^$all
+||draugimbra.casa^$all
+||niledi.com^$all
+||brbr-sale.shop^$all
+||ravalizio-digital.pages.dev^$all
+||oxmiel.shop^$all
+||ovsaro.shop^$all
+||olx.pl-ogloszenia247.icu^$all
+||ivdora.shop^$all
+||reedpedrch.shop^$all
+||imvoro.shop^$all
+||teleocatxr.icu^$all
+||qdp-re.fit^$all
+||pl-ogloszenia247.icu^$all
+||gavune.shop^$all
+||reedbhench.shop^$all
+||willowsttand.shop^$all
+||lorevu.shop^$all
+||102747event3838bilety82929.sbs^$all
+||rusticpherch.shop^$all
+||lormex.shop^$all
+||imbrariass.casa^$all
+||qaradiantsky.shop^$all
+||biasmbiond.casa^$all
+||oakcornerfcart.shop^$all
+||birchrgest.shop^$all
+||olx.102747event3838bilety82929.sbs^$all
+||fernnoofk.shop^$all
+||collidisar.casa^$all
+||qasacredmoon.shop^$all
+||birchaccengtcart.shop^$all
+||arnoldbmcdaniel.shop^$all
+||teleeechol.icu^$all
+||okafintorarisu-ai.com^$all
+||aukcja-78468214.cfd^$all
+||velelequ4nteth-ai.net^$all
+||sarenineus.shop^$all
+||telestprou.icu^$all
+||www.sagesanctuaryau.com^$all
+||all.joaiakapaiker.com^$all
+||allegrolokalnie.aukcja-78468214.cfd^$all
+||keerieaste.casa^$all
+||allegrolokalnie.pl-630917.cfd^$all
+||paneraorlando.com^$all
+||veritaswealth-digital.pages.dev^$all
+||pl-paycore-472874848384.cyou^$all
+||www.localselectionau.com^$all
+||urzad-skarbowypl.com^$all
+||allegrolokalnie.fk26389dk.sbs^$all
+||olx.pl-payu-order-7395291.web.id^$all
+||pl-payu-order-7395291.web.id^$all
+||teleurepro.shop^$all
+||qubiquantai-engine-com.pages.dev^$all
+||teleltraso.shop^$all
+||amplerendovance-digital.pages.dev^$all
+||teleonxxdi.shop^$all
+||teleaterxu.shop^$all
+||confirmation-advanced-reserv-v485753325895.com^$all
+||rendaurmence.click^$all
+||myregister-acces.com^$all
+||f9246702.kinderlernennaehen.de^$all
+||reservesafegrove-digital.pages.dev^$all
+||afrinews24.site^$all
+||aukcja-7845963.cfd^$all
+||allegro-lokalnie.pl-3857294.sbs^$all
+||allegrolokalnie.aukcja-7845963.cfd^$all
+||eurzad-skarbowy-pl.com^$all
+||truly1-adipisci84.cfd^$all
+||telexleace.shop^$all
+||telenlockp.help^$all
+||intaguncel.casa^$all
+||cankespedi.casa^$all
+||pythaimpal.casa^$all
+||sdimemanov.casa^$all
+||fdgbf.sbs^$all
+||allegrolokalnie.fdgbf.sbs^$all
+||aktywna-subskrypcja.com^$all
+||sporgtorch.casa^$all
+||urzad-skarbowy-pl.com^$all
+||olx.pl-payu-order-7395291.my.id^$all
+||allegrolokalnie.kup271.click^$all
+||teleitholu.beer^$all
+||allegro-lokalnie.pl-5739957.cfd^$all
+||allegro.kup271.click^$all
+||nondobagor.casa^$all
+||olx.kup271.click^$all
+||truly0-est96.cfd^$all
+||monolbetea.casa^$all
+||vinted.kup271.click^$all
+||complacher.casa^$all
+||estolthund.casa^$all
+||tintedormi.casa^$all
+||allegrolokalnie.pl-oferta0196072.icu^$all
+||zorzawartanis-shop.pages.dev^$all
+||olx.pl-payu-order-7395291.biz.id^$all
+||pl-oferta0196072.icu^$all
+||palesporte.casa^$all
+||saldowka-click.pages.dev^$all
+||insilsunda.casa^$all
+||allegrolokalnie.kuppteraz.bond^$all
+||syntecai-software-com.pages.dev^$all
+||truly2-molestiae26.cfd^$all
+||3dv3957wixh246sug3749sb363.cfd^$all
+||pl-h837fnsdf234sdf.com^$all
+||oferta832213.shop^$all
+||olx.oferta832213.shop^$all
+||allegrolokalnie.dk26873fk.sbs^$all
+||oferta832102.shop^$all
+||pl-ogloszenie281097825.cfd^$all
+||canorivex-click.pages.dev^$all
+||vernataceldorio-shop.pages.dev^$all
+||gorvulikent-digital.pages.dev^$all
+||tramarexomax-shop.pages.dev^$all
+||smart.fratiimicliuc.ro^$all
+||olx.pl-payu-order-7395292.sbs^$all
+||zaebbatelskidomen.shop^$all
+||platnosc-online.live^$all
+||btcsaldorio920-shop.pages.dev^$all
+||impalchink.casa^$all
+||cliffsfundmere-click.pages.dev^$all
+||clarkescai.casa^$all
+||ammatbinde.casa^$all
+||inpost.pl-payu-order-7395292.bond^$all
+||neetasodhipatil.com^$all
+||truly5-delectus35.cfd^$all
+||levantefondorio-digital.pages.dev^$all
+||ofiotinfor.casa^$all
+||dynamictrevion-system-digital.pages.dev^$all
+||inpost.pl-payu-order-7395291.my.id^$all
+||riallrimpa.casa^$all
+||halaltradeaisystem-com.pages.dev^$all
+||melassplas.casa^$all
+||directpatrimonor-engine-digital.pages.dev^$all
+||truly8-impedit84.cfd^$all
+||disdicouch.casa^$all
+||discoaffie.casa^$all
+||orvustix-digital.pages.dev^$all
+||rqpbinary-sys-pro.pages.dev^$all
+||istitcrist.casa^$all
+||pko-poland-legal-casino.bonus-stores-games.com^$all
+||elimidisco.casa^$all
+||treassiste.casa^$all
+||runupondem.weebly.com^$all
+||cantekilhi.casa^$all
 ||truly5-voluptates33.cfd^$all
 ||ultratrade-software-com.pages.dev^$all
 ||valerisenergy-software-com.pages.dev^$all
@@ -167020,622 +167307,3 @@ youtube.com##ytm-shorts-lockup-view-model-v2
 ||tejevelocity.wiki^$all
 ||tejeexplorer.club^$all
 ||tejepioneeri.fit^$all
-||thevintagevaultco.shop^$all
-||precodiric.cyou^$all
-||noverdecer.cyou^$all
-||banhtranmuoitayninh.com^$all
-||prehesublu.cyou^$all
-||racceweeti.cyou^$all
-||entsuun.com^$all
-||novagshift.shop^$all
-||dicolcavil.cyou^$all
-||theshankyard.shop^$all
-||echozpodmorza.pro^$all
-||triumphantbig.boozybrowser.com^$all
-||promescoll.cyou^$all
-||donnadiaz.shop^$all
-||wearandlayer.shop^$all
-||goalscube.symplgamesdataserver.com^$all
-||vaudioz.cfd^$all
-||storiesoftech.com^$all
-||yasamdanrenkler.com^$all
-||propellordigital.com^$all
-||ddp.theshopsphere.shop^$all
-||shopiris.shop^$all
-||bagwhisper.shop^$all
-||succeaitio.cyou^$all
-||dziennikprzejscia.info^$all
-||thegelcushion.shop^$all
-||theshagreen.shop^$all
-||vinted.9134.help^$all
-||structuresstony.mom^$all
-||packandpull.shop^$all
-||vortexscode.shop^$all
-||noblevest.shop^$all
-||sballassag.cyou^$all
-||orangeloc.mylawyerglendale.com^$all
-||basilcextend.propellordigital.com^$all
-||unittemp.boozybrowser.com^$all
-||soulbefore.yasamdanrenkler.com^$all
-||ggamea.yasamdanrenkler.com^$all
-||reloadzglossy.storiesoftech.com^$all
-||faktyzprzystani.info^$all
-||echoprzystankow.xyz^$all
-||kronikaskwerkowa.top^$all
-||gridglass.storiesoftech.com^$all
-||rtidex.sloanlyfans.com^$all
-||tcont.whiterosecleaning.com^$all
-||puroforma.shop^$all
-||intraradio.cyou^$all
-||autocracoo.cyou^$all
-||relacjezlatarni.xyz^$all
-||netpla.cyou^$all
-||tunnemolla.cyou^$all
-||www.saway-shoe.co^$all
-||norzelo.vip^$all
-||rolledxexpose.storiesoftech.com^$all
-||ozkaryapisistemleri.com^$all
-||pseudcello.cyou^$all
-||oblitbewar.cyou^$all
-||riammpedan.cyou^$all
-||qojscxmy.shop^$all
-||kronikamiejskowa.top^$all
-||squalunpor.cyou^$all
-||finance99-vel76.sbs^$all
-||swampsboll.cyou^$all
-||allegrolokalnie.309238h75.shop^$all
-||vinted.309238h75.shop^$all
-||xn--albilet-b9a.309238h75.shop^$all
-||olx.hhgi3488g2.xyz^$all
-||allebilet.hhgi3488g2.xyz^$all
-||allegrolokalnie.hhgi3488g2.xyz^$all
-||309238h75.shop^$all
-||aiebilet.309238h75.shop^$all
-||hhgi3488g2.xyz^$all
-||olx.309238h75.shop^$all
-||allebilet.309238h75.shop^$all
-||allegrolokainie.309238h75.shop^$all
-||allegrolokalne.hhgi3488g2.xyz^$all
-||alebilet.hhgi3488g2.xyz^$all
-||vinted.hhgi3488g2.xyz^$all
-||xn--albilet-b9a.hhgi3488g2.xyz^$all
-||aiebilet.hhgi3488g2.xyz^$all
-||allegro.hhgi3488g2.xyz^$all
-||allegro-lokalnie.hhgi3488g2.xyz^$all
-||allegrolokalne.309238h75.shop^$all
-||alebilet.309238h75.shop^$all
-||allegro-lokalnie.309238h75.shop^$all
-||allegrolokainie.hhgi3488g2.xyz^$all
-||alebilet.smar9y5478723.xyz^$all
-||xn--albilet-b9a.smar9y5478723.xyz^$all
-||allebilet.smar9y5478723.xyz^$all
-||smar9y5478723.xyz^$all
-||quartzacircle.paymyroll.com^$all
-||olx.smar9y5478723.xyz^$all
-||loopstand.paymyroll.com^$all
-||allegro.smar9y5478723.xyz^$all
-||silkyunif.cfd^$all
-||sharesee.info^$all
-||initiengine.thetmjtrick.com^$all
-||allegrolokalne.smar9y5478723.xyz^$all
-||tewznvqlka.shop^$all
-||windmtop.click^$all
-||bundlekiwi.lol^$all
-||instancesdeep.sloanlyfans.com^$all
-||gooditwist.rois-soleil.com^$all
-||allegrolokalnie.smar9y5478723.xyz^$all
-||sitaglobe.rois-soleil.com^$all
-||tejegiaztl.club^$all
-||badbgiant.cyou^$all
-||giftsym.danielconesa.com^$all
-||shapescasual.seemsnerdy.com^$all
-||aiebilet.smar9y5478723.xyz^$all
-||foundpoint.danielconesa.com^$all
-||tejegtphnb.top^$all
-||quickchain.info^$all
-||beigeimpa.seemsnerdy.com^$all
-||allegro-lokalnie.smar9y5478723.xyz^$all
-||fartherview.whiterosecleaning.com^$all
-||ogrow.best^$all
-||programytall.info^$all
-||vinted.smar9y5478723.xyz^$all
-||earlyqueen.sbs^$all
-||allegrolokainie.smar9y5478723.xyz^$all
-||allegrolokalne.bih4837h4h93.shop^$all
-||allebilet.bih4837h4h93.shop^$all
-||allegrolokainie.bih4837h4h93.shop^$all
-||aiebilet.bih4837h4h93.shop^$all
-||olx.bih4837h4h93.shop^$all
-||allegro.bih4837h4h93.shop^$all
-||allegrolokalnie.bih4837h4h93.shop^$all
-||alebilet.bih4837h4h93.shop^$all
-||allegro-lokalnie.bih4837h4h93.shop^$all
-||vinted.bih4837h4h93.shop^$all
-||bih4837h4h93.shop^$all
-||xn--albilet-b9a.bih4837h4h93.shop^$all
-||damoilecca.cyou^$all
-||plainjade.info^$all
-||humpla.stanmao.com^$all
-||gearpre.whiterosecleaning.com^$all
-||sorrichrom.cyou^$all
-||podgladperonowy.info^$all
-||bluemnkey.com^$all
-||allegro.309238h75.shop^$all
-||biezacezmurow.top^$all
-||arterallic.cyou^$all
-||tejegxjdlo.click^$all
-||harmonizedtiny.homes^$all
-||passagesplus.mom^$all
-||euchrdrear.cyou^$all
-||nanofdate.custom-writings.com^$all
-||aiebilet.12939h74.xyz^$all
-||commeaguzz.cyou^$all
-||xaxcybz.com^$all
-||allegro-lokalnie.12939h74.xyz^$all
-||olx.goof8471230m.bond^$all
-||xn--albilet-b9a.goof8471230m.bond^$all
-||allegro-lokalnie.goof8471230m.bond^$all
-||allegrolokainie.goof8471230m.bond^$all
-||nordpostapp.tempurl.host^$all
-||allebilet.goof8471230m.bond^$all
-||aiebilet.goof8471230m.bond^$all
-||olx.oy845845j.shop^$all
-||alebilet.goof8471230m.bond^$all
-||invisalignisantasi.com^$all
-||goof8471230m.bond^$all
-||allegrolokalne.goof8471230m.bond^$all
-||aiebilet.rywna4712899.shop^$all
-||olx.rywna4712899.shop^$all
-||allegrolokalne.rywna4712899.shop^$all
-||allebilet.rywna4712899.shop^$all
-||syrphpheno.cyou^$all
-||umstambas.cyou^$all
-||allegrolokainie.rywna4712899.shop^$all
-||soperdigre.cyou^$all
-||allegro-lokalnie.rywna4712899.shop^$all
-||lumetrixajans.com^$all
-||alebilet.12939h74.xyz^$all
-||rhsigorta.com^$all
-||allegro.12939h74.xyz^$all
-||arcpointgroup.pro^$all
-||randevua.com^$all
-||allegrolokainie.12939h74.xyz^$all
-||12939h74.xyz^$all
-||olx.12939h74.xyz^$all
-||tejegiufqpn.wiki^$all
-||allegrolokalne.12939h74.xyz^$all
-||rywna4712899.shop^$all
-||tejeghekmrd.club^$all
-||widestony.xyz^$all
-||allegrolokalnie.rywna4712899.shop^$all
-||tejegjykqn.club^$all
-||olx.lokalna-3431212.sbs^$all
-||instaapex.sbs^$all
-||allegro.lokalna-3431212.sbs^$all
-||boostedtrade.monster^$all
-||lokalna-3431212.sbs^$all
-||xn--albilet-b9a.rywna4712899.shop^$all
-||vinted.rywna4712899.shop^$all
-||evers.lol^$all
-||allegrolokalnie.lokalna-3431212.sbs^$all
-||alebilet.rywna4712899.shop^$all
-||atmospherehot.lat^$all
-||allegro.rywna4712899.shop^$all
-||saurani.shop^$all
-||renuncesto.cyou^$all
-||rosurp.com^$all
-||potwierdzolxsprzedas.info^$all
-||basahuiufiureki.site^$all
-||roopantis.cyou^$all
-||vinted.ofert54034938h5h5.shop^$all
-||allegro.ofert54034938h5h5.shop^$all
-||olx.ofert54034938h5h5.shop^$all
-||allegrolokalne.ofert54034938h5h5.shop^$all
-||allegrolokalnie.ofert54034938h5h5.shop^$all
-||suffidefet.cyou^$all
-||alebilet.ofert54034938h5h5.shop^$all
-||ofert54034938h5h5.shop^$all
-||allegrolokainie.ofert54034938h5h5.shop^$all
-||ataskonut.com^$all
-||aiebilet.ofert54034938h5h5.shop^$all
-||allegro.ofeer2r39831.xyz^$all
-||twabwdux.shop^$all
-||ofeer2r39831.xyz^$all
-||olx.ofeer2r39831.xyz^$all
-||alebilet.ofeer2r39831.xyz^$all
-||allegro-lokalnie.ofeer2r39831.xyz^$all
-||aiebilet.ofeer2r39831.xyz^$all
-||xn--albilet-b9a.ofeer2r39831.xyz^$all
-||xn--albilet-b9a.12939h74.xyz^$all
-||vinted.12939h74.xyz^$all
-||allebilet.12939h74.xyz^$all
-||allebilet.ofert54034938h5h5.shop^$all
-||xn--albilet-b9a.ofert54034938h5h5.shop^$all
-||yourtopwinner.us^$all
-||allegro-lokalnie.ofert54034938h5h5.shop^$all
-||allegrolokalnie.ofeer2r39831.xyz^$all
-||fictive.lol^$all
-||vinted.ofeer2r39831.xyz^$all
-||aggraappro.cyou^$all
-||allegrolokainie.ofeer2r39831.xyz^$all
-||pilbataryamarketi.com^$all
-||allegrolokalne.ofeer2r39831.xyz^$all
-||rylkopl.shop^$all
-||allebilet.ofeer2r39831.xyz^$all
-||oy845845j.shop^$all
-||10209j8j8.shop^$all
-||vinted.goof8471230m.bond^$all
-||olx.10209j8j8.shop^$all
-||allegrolokalne.10209j8j8.shop^$all
-||allegro.oy845845j.shop^$all
-||alebilet.10209j8j8.shop^$all
-||allegrolokainie.10209j8j8.shop^$all
-||allegro-lokalnie.oy845845j.shop^$all
-||allegrolokainie.oy845845j.shop^$all
-||allegrolokalnie.oy845845j.shop^$all
-||aiebilet.10209j8j8.shop^$all
-||vinted.10209j8j8.shop^$all
-||allegrolokalnie.goof8471230m.bond^$all
-||allegro-lokalnie.10209j8j8.shop^$all
-||allebilet.10209j8j8.shop^$all
-||xn--albilet-b9a.10209j8j8.shop^$all
-||allegrolokalnie.10209j8j8.shop^$all
-||xn--albilet-b9a.oy845845j.shop^$all
-||allebilet.oy845845j.shop^$all
-||alebilet.oy845845j.shop^$all
-||allegro.10209j8j8.shop^$all
-||vinted.oy845845j.shop^$all
-||aiebilet.oy845845j.shop^$all
-||allegro-lokalnie.8h723810.xyz^$all
-||alebilet.8h723810.xyz^$all
-||vinted.8h723810.xyz^$all
-||allebilet.8h723810.xyz^$all
-||xn--albilet-b9a.8h723810.xyz^$all
-||allegrolokalne.8h723810.xyz^$all
-||allegrolokalnie.8h723810.xyz^$all
-||allegrolokainie.saort4938h45.cfd^$all
-||allegrolokalne.saort4938h45.cfd^$all
-||saort4938h45.cfd^$all
-||allegro.saort4938h45.cfd^$all
-||allegro-lokalnie.saort4938h45.cfd^$all
-||allegrolokalne.oy845845j.shop^$all
-||allegrolokainie.8h723810.xyz^$all
-||olx.8h723810.xyz^$all
-||aiebilet.8h723810.xyz^$all
-||8h723810.xyz^$all
-||allegro.8h723810.xyz^$all
-||vinted.saort4938h45.cfd^$all
-||xn--albilet-b9a.saort4938h45.cfd^$all
-||olx.saort4938h45.cfd^$all
-||akrwjeip.shop^$all
-||allebilet.saort4938h45.cfd^$all
-||foesoflegacy.com^$all
-||alebilet.saort4938h45.cfd^$all
-||allegrolokalnie.saort4938h45.cfd^$all
-||ummanbilimmerkezi.com^$all
-||aiebilet.saort4938h45.cfd^$all
-||olx.1023010h04.shop^$all
-||aiebilet.1023010h04.shop^$all
-||allegrolokalnie.1023010h04.shop^$all
-||olx.2393877.bond^$all
-||allegro-lokalnie.aukcje564349.lol^$all
-||allegro-lokalnie.2393877.bond^$all
-||allebilet.aukcje564349.lol^$all
-||xn--albilet-b9a.2393877.bond^$all
-||allegrolokainie.28821392h5.shop^$all
-||allegro.2393877.bond^$all
-||28821392h5.shop^$all
-||2393877.bond^$all
-||allegro-lokalnie.28821392h5.shop^$all
-||allegro.0989lh6534f1.shop^$all
-||allegrolokalnie.aukcje564349.lol^$all
-||allebilet.0989lh6534f1.shop^$all
-||alebilet.aukcje564349.lol^$all
-||allegrolokalnie.0989lh6534f1.shop^$all
-||aiebilet.aukcje564349.lol^$all
-||allegrolokainie.0989lh6534f1.shop^$all
-||aukcje564349.lol^$all
-||alebilet.0989lh6534f1.shop^$all
-||olx.aukcje564349.lol^$all
-||0989lh6534f1.shop^$all
-||xn--albilet-b9a.aukcje564349.lol^$all
-||aiebilet.0989lh6534f1.shop^$all
-||allegrolokalne.0989lh6534f1.shop^$all
-||aiebilet.28821392h5.shop^$all
-||vinted.1023010h04.shop^$all
-||olx.28821392h5.shop^$all
-||xn--albilet-b9a.1023010h04.shop^$all
-||allegrolokalne.28821392h5.shop^$all
-||1023010h04.shop^$all
-||allegrolokalne.aukcje564349.lol^$all
-||allegro-lokalnie.1023010h04.shop^$all
-||vinted.aukcje564349.lol^$all
-||allebilet.1023010h04.shop^$all
-||allebilet.28821392h5.shop^$all
-||allegro.1023010h04.shop^$all
-||allegro.aukcje564349.lol^$all
-||allegrolokalne.1023010h04.shop^$all
-||allegrolokainie.aukcje564349.lol^$all
-||allegrolokainie.1023010h04.shop^$all
-||vinted.28821392h5.shop^$all
-||alebilet.1023010h04.shop^$all
-||allegro.28821392h5.shop^$all
-||xn--albilet-b9a.28821392h5.shop^$all
-||olx.0989lh6534f1.shop^$all
-||allebilet.2393877.bond^$all
-||vinted.0989lh6534f1.shop^$all
-||alebilet.2393877.bond^$all
-||gooretan.xyz^$all
-||idrofhepat.cyou^$all
-||aiebilet.2393877.bond^$all
-||allegrolokalne.2393877.bond^$all
-||allegro-lokalnie.0989lh6534f1.shop^$all
-||allegrolokainie.2393877.bond^$all
-||torvinari.eu^$all
-||xn--albilet-b9a.0989lh6534f1.shop^$all
-||vinted.2393877.bond^$all
-||allegrolokalnie.12939h74.xyz^$all
-||naticdualm.cyou^$all
-||titolarrog.cyou^$all
-||allegrolokalnie.2393877.bond^$all
-||ademsertkarmenenerji.com^$all
-||linestradesign.com^$all
-||finance95-nostrum78.sbs^$all
-||www.meblefabryka.shop^$all
-||valtorinix.com^$all
-||reginadonna.com^$all
-||thalvorix.com^$all
-||kinetek-motor.com^$all
-||koranvelth.com^$all
-||necrodeter.cyou^$all
-||virtualofficepremium.com^$all
-||trackyoursorder.us^$all
-||gundem-enerji.com^$all
-||ruyatabiri.xyz^$all
-||trtavm.com^$all
-||thespacestrategist.com^$all
-||olx.smart-ofera23393919.shop^$all
-||allegrolokalnie.smart-ofera23393919.shop^$all
-||smart-ofera23393919.shop^$all
-||allegro.smart-ofera23393919.shop^$all
-||o1ot-1lxp1f645.hs7dcw.top^$all
-||safeyourbrowser.us^$all
-||generalmotorsankara.com^$all
-||nice2gether.com^$all
-||gwieconcl.cyou^$all
-||sbisariann.cyou^$all
-||hansanelektronik.com^$all
-||teranem.xyz^$all
-||anyma-bilet-pl.com^$all
-||sefa7.com^$all
-||aspaytr.com^$all
-||ezebra.outdeo.shop^$all
-||synchrotone.com^$all
-||learndevelopsucceed.org^$all
-||kioipoeriosfiosd.site^$all
-||headmana.cfd^$all
-||apolluxe.com^$all
-||ol-xpaczka.asi3k223.sbs^$all
-||finance99-aut23.mom^$all
-||arts-4-all.com^$all
-||h4ndth.casa^$all
-||topstorybreak.pro^$all
-||kilaa-soun.xyz^$all
-||juiooisdfosifofs.site^$all
-||proverecus.cyou^$all
-||ofisimiture.com^$all
-||smarttax312.com^$all
-||evimsahaneizmir.com^$all
-||q9.h4ndth.casa^$all
-||allegro.3737282733828.lol^$all
-||allegrolokalnie.3737282733828.lol^$all
-||olx.3737282733828.lol^$all
-||3737282733828.lol^$all
-||alfakdisin.cyou^$all
-||hobiarge.com^$all
-||agtesigla.cyou^$all
-||lokalna-ofera94949493292.xyz^$all
-||olx.lokalna-ofera94949493292.xyz^$all
-||allegrolokalnie.lokalna-ofera94949493292.xyz^$all
-||allegrolokalnie.lokalna-ofeta3465654.shop^$all
-||allegro.lokalna-ofera94949493292.xyz^$all
-||form.hhl2010.com^$all
-||zf9.h4ndth.casa^$all
-||shininglightinitiative.org^$all
-||lidkkvip.shop^$all
-||lioreken.site^$all
-||e-tatilci.com^$all
-||correpolly.cyou^$all
-||inpost.paycore-24.cfd^$all
-||kidskoaching.com^$all
-||chipolinoturkiye.com^$all
-||allegrolokalnie.lokalna-ofeta56362.sbs^$all
-||footpath-egotistic-manual.ngrok-free.dev^$all
-||yinebanagel.com^$all
-||dissedesec.cyou^$all
-||ol-xpaczka.asi3k223.cyou^$all
-||giftbox3d.com^$all
-||havuzasansoru.com^$all
-||digitaltiplevel.com^$all
-||infelrimod.cyou^$all
-||account.digitals.vu^$all
-||checkbuy1184.shop^$all
-||jcglobenix.com^$all
-||silivrihafriyat.com^$all
-||rivisrichi.cyou^$all
-||www.assetrecover.click^$all
-||assetrecover.click^$all
-||shidaoyinzuo.com^$all
-||sdormdispr.cyou^$all
-||massitotem.cyou^$all
-||allegrolokalnie.lokalna-oferta85325.cfd^$all
-||bombsheonline.shop^$all
-||peonxfio.shop^$all
-||ikcontech.cam^$all
-||amlwerifex.online^$all
-||abbisbubol.cyou^$all
-||theaglet.shop^$all
-||olx.pl-010212.xyz^$all
-||pl-010212.xyz^$all
-||allegro.pl-010212.xyz^$all
-||allegrolokalnie.pl-010212.xyz^$all
-||security-notice.vercel.app^$all
-||kimiyawax.com^$all
-||melancholyty.top^$all
-||365yol.com^$all
-||offstra.com^$all
-||toptanav.com^$all
-||h8ngbe.cfd^$all
-||kd6gp.h4ndth.casa^$all
-||m6pk2qw.hair^$all
-||documents.announced.digital^$all
-||paczka.regabne.icu^$all
-||fibersaksial.com^$all
-||sitrakmarmara.com^$all
-||finance93-ut74.sbs^$all
-||mocciunmis.cyou^$all
-||isee-robotics.com^$all
-||futuredel.groovydoodle.com^$all
-||n11premium.com^$all
-||sapicomutfak.com^$all
-||phrasema.com^$all
-||kenzabet.com^$all
-||velox-key.site^$all
-||finance99-provident82.sbs^$all
-||winnerwond.promiedosapp.com^$all
-||lnteria.icu^$all
-||poczta-pl.oimemt.icu^$all
-||pharm-pl.shop^$all
-||alikarantoprak.com^$all
-||jasmibioas.cyou^$all
-||ekserdogalgaz.com^$all
-||emlakvegaleri.com^$all
-||kiopsofoorkfslskdf.site^$all
-||sultanbugday.com^$all
-||nowe-25-06-26.click^$all
-||uzatmabirader.com^$all
-||polshome.shop^$all
-||alebiletoferta9.sbs^$all
-||galamexicanaecuador.com^$all
-||rezervkanit.com^$all
-||allegrolokalnie.smart-92542.cfd^$all
-||extruorant.cyou^$all
-||spanisquam.cyou^$all
-||kphbowga.shop^$all
-||francishomelive.com^$all
-||ersahicgiyim.online^$all
-||sgpositron.com^$all
-||form.100dollarhuds.com^$all
-||form.shenghuida56.com^$all
-||clubfenerbahce.com^$all
-||eurodental.info^$all
-||inpostpl.one^$all
-||srv250136.hoster-test.ru^$all
-||promptcanyon.net^$all
-||anadolutipbirligi.org^$all
-||dieaaccie.cyou^$all
-||alpinainvestlimited.com^$all
-||cfd.alpinainvestlimited.com^$all
-||beh8nfbrie.shop^$all
-||mischbloss.cyou^$all
-||softkatman.net^$all
-||ozkomkompresor.com^$all
-||aliciburada.com^$all
-||tdrdwhxxgjzhztwxtxsf-dp9ctcz1v8gi.edgeone.dev^$all
-||doysos.com^$all
-||uknorthpinehub.com^$all
-||ritualseu.shop^$all
-||onuryapikarasu.com^$all
-||sehrisera.com^$all
-||srolife.com^$all
-||alphaotomotiv.com^$all
-||vavorolmi.cyou^$all
-||finance91-earum7.mom^$all
-||shoperify.offer31514.rest^$all
-||incisplati.cyou^$all
-||ozanlarmetalrafineri.com^$all
-||thesofttoe.shop^$all
-||themckaywelt.shop^$all
-||dpdlocali-ixg.bond^$all
-||dpdlocali-yoi.bond^$all
-||dpdlocali-ygu.bond^$all
-||kolayfresh.com^$all
-||dpdbhf-pl.cyou^$all
-||dpdbhf-pl.icu^$all
-||dpdbhf-pl.cfd^$all
-||sefa14.com^$all
-||motorsveni.cyou^$all
-||colsanmarketim.com^$all
-||gaziantepeskici.com^$all
-||alebilet.oferta84.lat^$all
-||prenedisin.cyou^$all
-||felvoritha.com^$all
-||axneyxs.com^$all
-||stroutdoorgear.shop^$all
-||peradizayn.shop^$all
-||us-dewalt.shop^$all
-||zikirler.com^$all
-||ukriveroakview.com^$all
-||cedarporchdaily.eu^$all
-||cotrivia.com^$all
-||aldiusa.cvmnkmart.shop^$all
-||noro.bet^$all
-||dentadenpoliklinik.com^$all
-||travatofi.cyou^$all
-||bebekstudio.com^$all
-||aldiusa.stxlamart.shop^$all
-||kidrnuwu.shop^$all
-||ilanlistele.com^$all
-||oidues.shop^$all
-||deal-bonus.de^$all
-||iysk009.shop^$all
-||safirhavayollari.com^$all
-||velmorafragrance.com^$all
-||borekcikadir.com^$all
-||bulalsepetle.com^$all
-||ukmaplecrestpoint.com^$all
-||ukgreenharborpark.com^$all
-||ukelmcrestlane.com^$all
-||ukfoxglenview.com^$all
-||sciencewizard.activelyintimate.com^$all
-||proteesul.cyou^$all
-||thenlimited.faceunique.com^$all
-||tisionfat.cfd^$all
-||saatcini.com^$all
-||balmiscay.shop^$all
-||izmirgunesenerjisistemleri.com^$all
-||nordicmeble.shop^$all
-||inovateg.com^$all
-||sadonaso.com^$all
-||akujet.shop^$all
-||radyo06.com^$all
-||velouraveilateliler.com^$all
-||albedofruits.com^$all
-||rhxd168.com^$all
-||turkeyaiporttransfer.com^$all
-||droncum.com^$all
-||meglielect.cyou^$all
-||ukwillowbrookway.com^$all
-||ukwoodlandcrest.com^$all
-||ukstonefieldlane.com^$all
-||kelimeyarisi.com^$all
-||idead.info^$all
-||postap.qpon^$all
-||uksilverridgehub.com^$all
-||kapiyagidiniz.com^$all
-||rolped.com^$all
-||idead.net^$all
-||topraktoprak.com^$all
-||tevezqkplm.shop^$all
-||infagpessa.cyou^$all
-||ugcbul.com^$all
-||proactivesaglik.shop^$all
-||allegro-lokalnie.pl-478857818758322.sbs^$all
-||alebilet.pl-478857818758322.sbs^$all
-||allegro.pl-478857818758322.sbs^$all
-||allegrolokainie.pl-478857818758322.sbs^$all
-||olx.pl-478857818758322.sbs^$all
-||vinted.pl-478857818758322.sbs^$all
-||xn--albilet-b9a.pl-478857818758322.sbs^$all
-||allebilet.pl-478857818758322.sbs^$all
-||allegrolokalne.pl-478857818758322.sbs^$all
